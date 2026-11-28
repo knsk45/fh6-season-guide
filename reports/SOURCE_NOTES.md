@@ -6947,3 +6947,42 @@ Spring ForzaLabs: https://forza.labsgg.com/series/details — перечисля
 - `activity_12_horizon_play`: Осмотрена целая плитка «City Break»: название и тип соответствуют текущей активности; исходник и подготовленный файл совпадают по SHA-256. Spring ForzaLabs перечисляет эту активность и её изображение. SHA-256: `ae2e4e673fd4e8cb5f02999adae1efd50a90a2a747637afe536c5446a753109b`.
 - `activity_13_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Shimanoyama Circuit»: название и тип соответствуют текущей активности; исходник и подготовленный файл совпадают по SHA-256. Месячное доказательство сохранено; обе трассы подтверждены Spring Information Thread. SHA-256: `fbac22d57b3d912cb4f699e12d2d5fbd3c71f01b623f16e9687bae2dc97ef5b4`.
 - `activity_14_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Edo Circuit»: название и тип соответствуют текущей активности; исходник и подготовленный файл совпадают по SHA-256. Месячное доказательство сохранено; обе трассы подтверждены Spring Information Thread. SHA-256: `a13089ebe7a313d864144186b744b3cb6a595005b415b9bc1168e113acce23ed`.
+
+## Живой редакционный аудит — 2026-11-29 06:00 Asia/Krasnoyarsk
+
+Каноническая весна City Life активна 26.11 21:30 — 03.12 21:30 (+07:00): официальный Playlist прямо называет Spring 26 ноября — 3 декабря. Переход не требуется; lastContentUpdate не менялся. Официальная таблица Weekly указывает 2022 Wuling Hongguang Mini EV, тогда как текущая плитка и две текущие темы Reddit указывают 2013 Wuling Sunshine S и четыре главы; конфликт сохранён.
+
+- `fandom_series_category`: unavailable — запрос категории недоступен, поиск заблокирован robots.txt: https://forza.fandom.com/wiki/Category:Series_(FH6)
+- `fandom_current`: unavailable — главная вернула 402: https://forza.fandom.com/
+- `forza_playlist`: checked — Spring 26.11–03.12; таблица содержит все семь Daily, события и ограничения, в Weekly имеется указанный конфликт: https://forza.net/fh6playlists
+- `forza_news`: checked — новость 2 ноября описывает City Life, запуск 5 ноября и Edo Circuit: https://forza.net/en-GB/news/forza-horizon-6-series-7
+- `forza_support_release_notes`: checked — настроенный URL недоступен; актуальный раздел FH6 перечисляет патчи 5 и 2 ноября: https://support.forza.net/hc/en-us/sections/51701872316947-Release-Notes-and-Known-Issues
+- `forza_support_known_issues`: checked — открыта страница известных проблем, совпадения Festival Playlist в тексте нет: https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues
+- `forza_forums_official`: no_current_item — тег перенаправляет на общую страницу форума, текущего объявления Spring не найдено: https://forza.net/forums
+- `reddit_forzahorizon`: checked — Spring breakdown и награды текущей серии: https://www.reddit.com/r/ForzaHorizon/comments/1y618vt/fh6_series_7_spring_breakdown_and_rewards/
+- `reddit_forzahorizon6`: checked — текущий Spring guide подтверждает 2013 Wuling, главы, семь датированных Daily и код 100 060 745: https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/
+- `reddit_forza`: checked — Information Thread подтверждает семь Daily, обе месячные трассы и сброс 3 декабря 14:30 UTC: https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/
+- `reddit_forzatune`: no_current_item — открыта лента, поиск не выявил подтверждённого поста City Life Spring в этом сообществе: https://www.reddit.com/r/ForzaTune/
+- `forza_horizon_hub`: checked — открыта главная с каталогом автомобилей, Playlist и картой: https://forzahorizonhub.com/
+- `forza_labs_collector`: checked — открыт автомобильный список коллекции: https://forza.labsgg.com/collector-tool
+- `forza_labs_map`: checked — открыта интерактивная карта; сама по себе не подтверждает решение сундука: https://forza.labsgg.com/interactive-map
+- `escorenews_fh6`: unavailable — раздел недоступен; поиск не подтвердил свежий гайд Spring: https://escorenews.com/en/games/forza-horizon-6
+- `dungg_playlist`: unavailable — плейлист вернул cache miss; поиск нашёл канал и старые видео, но текущий выпуск Spring не подтверждён: https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF
+
+ForzaLabs перечисляет Spring, все 13 отдельных плиток и обе месячные трассы: https://forza.labsgg.com/series/details . Daily — текстовый список, не плитка.
+
+Проверка изображений 29 ноября: локально осмотрены все 13 целых плиток, их названия и типы соответствуют активностям текущей страницы ForzaLabs; подготовленные файлы побайтно совпадают с сохранёнными исходниками. Месячные Shimanoyama и Edo сохранены без изменения.
+- `activity_01_weekly`: Осмотрена целая плитка «Ray of Sunshine», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `76fe71a65ac127681a45ac02c01d8b027d38987342735f6ace89bbd5c6c95b47`.
+- `activity_02_daily`: Daily: seven dated conditions checked against official Playlist and Reddit; intentionally text-only, image and sourceImage empty. SHA-256: `None`.
+- `activity_03_photo`: Осмотрена целая плитка «#RadioCarCar», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `da697c1ec3ac3c210cf1dc5a465e027a5860e2bac83d0c22c763ac196e2a7357`.
+- `activity_04_treasure`: Осмотрена целая плитка «Tokyo City Region», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `ebe9c113348f3ed0a4171f0cc34958549b94b4dbd1419716e696985bda56964e`.
+- `activity_05_championship`: Осмотрена целая плитка «Beam Me Up», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `f3c835a9412437656a13ee1327a33793cfc178d465aea1852fa60264f0fb259d`.
+- `activity_06_championship`: Осмотрена целая плитка «You’re doing G-R8», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `1dc800c257f095c3dfce5dd52ff04a46bc28409d84f6d3910fbf6edc1d6fb5ba`.
+- `activity_07_championship`: Осмотрена целая плитка «Streets Ahead», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `e79a5475cb75e6260f7ea0efd210daf9efb4a0310cd360ec93589574ceab038b`.
+- `activity_08_time_attack`: Осмотрена целая плитка «Soni Time Attack», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `2c5f990033a8b34307965d81c58cc0d16932329d0acb853dba28d78259e5ada6`.
+- `activity_09_speed_trap`: Осмотрена целая плитка «Shibuya Crossing», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `69ef07f740157457838273e8cee6387eddfb6f35f5d191b8fb3f83065b608482`.
+- `activity_10_speed_zone`: Осмотрена целая плитка «Ocean Highway», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `c9aadaf7a2599d9f01af47107e215bd0dab87f4691c2b93ae949149383e845e5`.
+- `activity_11_trial`: Осмотрена целая плитка «Torque of the Town», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `bb447ba0c1904a0e47692433661b5a4364b32766a1eaa4b7ec0516e44d242a2c`.
+- `activity_12_horizon_play`: Осмотрена целая плитка «City Break», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `ae2e4e673fd4e8cb5f02999adae1efd50a90a2a747637afe536c5446a753109b`.
+- `activity_13_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Shimanoyama Circuit», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячные исходник и плитка сохранены без изменения. SHA-256: `fbac22d57b3d912cb4f699e12d2d5fbd3c71f01b623f16e9687bae2dc97ef5b4`.
+- `activity_14_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Edo Circuit», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячные исходник и плитка сохранены без изменения. SHA-256: `a13089ebe7a313d864144186b744b3cb6a595005b415b9bc1168e113acce23ed`.

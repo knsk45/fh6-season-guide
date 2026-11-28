@@ -5,7 +5,7 @@
     "surface": "dashboard",
     "title": "Forza Horizon 6: Series 7 «City Life» — Весна",
     "description": "Сезон действует до 2026-12-03T21:30:00+07:00",
-    "generatedAt": "2026-11-28T06:02:41.0000000+07:00",
+    "generatedAt": "2026-11-29T06:02:21.0000000+07:00",
     "blocks": [
       {
         "id": "activity_01_weekly",
@@ -115,7 +115,7 @@
   "snapshot": {
     "version": 1,
     "status": "ready",
-    "generatedAt": "2026-11-28T06:02:41.0000000+07:00",
+    "generatedAt": "2026-11-29T06:02:21.0000000+07:00",
     "datasets": {
       "publicationMetrics": {
         "title": "Динамика аудитории",
@@ -125,13 +125,6 @@
         },
         "description": "График показывает последний успешный замер за каждый из последних семи календарных дней по времени Красноярска.",
         "rows": [
-          {
-            "runId": "fh6-20261121-060014-979295",
-            "collectedAt": "2026-11-21T06:05:05.9437978+07:00",
-            "steamViews": 1427,
-            "steamFavorites": 86,
-            "githubViews": 4646
-          },
           {
             "runId": "fh6-20261122-060012-230153",
             "collectedAt": "2026-11-22T06:04:19.1032858+07:00",
@@ -173,6 +166,13 @@
             "steamViews": 1439,
             "steamFavorites": 86,
             "githubViews": 4840
+          },
+          {
+            "runId": "fh6-20261128-060009-878046",
+            "collectedAt": "2026-11-28T06:05:15.4446482+07:00",
+            "steamViews": 1440,
+            "steamFavorites": 86,
+            "githubViews": 4866
           }
         ]
       }
@@ -181,7 +181,7 @@
   },
   "sources": [],
   "package_info": {
-    "generated_at": "2026-11-28T06:02:41.0000000+07:00",
+    "generated_at": "2026-11-29T06:02:21.0000000+07:00",
     "workflow": "fh6-season-maintainer",
     "state_file": "data/current-season.json"
   }
