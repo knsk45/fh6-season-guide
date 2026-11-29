@@ -6986,3 +6986,26 @@ ForzaLabs перечисляет Spring, все 13 отдельных плито
 - `activity_12_horizon_play`: Осмотрена целая плитка «City Break», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `ae2e4e673fd4e8cb5f02999adae1efd50a90a2a747637afe536c5446a753109b`.
 - `activity_13_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Shimanoyama Circuit», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячные исходник и плитка сохранены без изменения. SHA-256: `fbac22d57b3d912cb4f699e12d2d5fbd3c71f01b623f16e9687bae2dc97ef5b4`.
 - `activity_14_monthly_rivals`: Осмотрена целая плитка «Monthly Rivals — Edo Circuit», название и тип совпадают с текущим Spring ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячные исходник и плитка сохранены без изменения. SHA-256: `a13089ebe7a313d864144186b744b3cb6a595005b415b9bc1168e113acce23ed`.
+
+## Живой редакционный аудит — 2026-11-30, Asia/Krasnoyarsk
+
+В 06:00 +07 каноническая Spring Series 7 активна с 26.11 21:30 до 03.12 21:30; официальный Playlist прямо называет City Life Spring 26 ноября — 3 декабря. Переход не требуется. `lastContentUpdate` не менялся. Официальная таблица для Ray of Sunshine называет 2022 Wuling Hongguang Mini EV, тогда как игровая плитка и текущие темы Reddit показывают 2013 Wuling Sunshine S; конфликт сохранён, без подмены игровой плитки.
+
+- `fandom_series_category`: unavailable — категория заблокирована robots.txt. https://forza.fandom.com/wiki/Category:Series_(FH6)
+- `fandom_current`: unavailable — главная вернула HTTP 402; поиск текущей страницы Fandom не подтвердил. https://forza.fandom.com/
+- `forza_playlist`: checked — Spring 26.11–03.12, семь Daily и условия событий; Weekly содержит отмеченный конфликт Wuling. https://forza.net/fh6playlists
+- `forza_news`: checked — материал City Life описывает серию и награды Spring. https://forza.net/en-GB/news/forza-horizon-6-series-7
+- `forza_support_release_notes`: checked — исходный адрес недоступен; раздел FH6 перечисляет релизы 5 и 2 ноября. https://support.forza.net/hc/en-us/sections/51701872316947-Release-Notes-and-Known-Issues
+- `forza_support_known_issues`: checked — текущая страница открыта, совпадений Festival Playlist в тексте нет. https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues
+- `forza_forums_official`: no_current_item — заданный тег перенаправляет на общую страницу форума; объявления Spring не обнаружено. https://forza.net/forums
+- `reddit_forzahorizon`: checked — Spring breakdown подтверждает награды и Monthly Rivals Edo. https://www.reddit.com/r/ForzaHorizon/comments/1y618vt/fh6_series_7_spring_breakdown_and_rewards/
+- `reddit_forzahorizon6`: checked — Spring guide на 26.11–03.12 перечисляет все семь Daily по датам и рекомендации. https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/
+- `reddit_forza`: checked — Spring Information Thread подтверждает семь Daily, награды и время сброса. https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/
+- `reddit_forzatune`: no_current_item — лента открылась со старым кэшем; поиск City Life Spring не подтвердил текущую публикацию именно в этом сообществе. https://www.reddit.com/r/ForzaTune/
+- `forza_horizon_hub`: checked — главная содержит каталог и карту, но называет устаревшую Series 6 и не доказывает актуальную неделю. https://forzahorizonhub.com/
+- `forza_labs_collector`: checked — чеклист содержит 657 автомобилей, не является решением текущего сундука. https://forza.labsgg.com/collector-tool
+- `forza_labs_map`: checked — карта перечисляет категории объектов и фото, не подтверждает расположение текущего сундука. https://forza.labsgg.com/interactive-map
+- `escorenews_fh6`: unavailable — раздел недоступен, поиск не подтвердил текущего гайда Spring. https://escorenews.com/en/games/forza-horizon-6
+- `dungg_playlist`: unavailable — плейлист вернул cache miss; поиск нашёл канал и старые выпуски, выпуск Spring Series 7 не подтверждён. https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF
+
+Официальный Playlist и Spring Information Thread перечисляют все семь Daily, включая будущие 1 и 2 декабря; датировку отдельно подтверждает Spring guide. Daily намеренно не имеет публичной плитки. Текущая страница ForzaLabs показывает Spring и названия отдельных активностей: https://forza.labsgg.com/series/details . 30 ноября осмотрены все 13 сохранённых плиток: название, тип и видимые ограничения соответствуют активности; исходник и подготовленный файл каждой пары совпадают по SHA-256. Monthly Rivals Shimanoyama и Edo сохранены без изменения. Новых фактов, требующих правки состояния, не обнаружено.
