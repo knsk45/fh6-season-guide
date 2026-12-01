@@ -7048,3 +7048,42 @@ ForzaLabs перечисляет Spring, все 13 отдельных плито
 - `activity_12_horizon_play`: Осмотрена целая игровая плитка «City Break»: тип, название и видимые ограничения соответствуют активности; исходник и подготовленный файл идентичны SHA-256. Текущая страница ForzaLabs перечисляет Spring и эту активность. SHA-256: `ae2e4e673fd4e8cb5f02999adae1efd50a90a2a747637afe536c5446a753109b`.
 - `activity_13_monthly_rivals`: Осмотрена целая игровая плитка «Monthly Rivals — Shimanoyama Circuit»: тип, название и видимые ограничения соответствуют активности; исходник и подготовленный файл идентичны SHA-256. Текущая страница ForzaLabs перечисляет Spring и эту активность. Месячное доказательство сохранено без изменения. SHA-256: `fbac22d57b3d912cb4f699e12d2d5fbd3c71f01b623f16e9687bae2dc97ef5b4`.
 - `activity_14_monthly_rivals`: Осмотрена целая игровая плитка «Monthly Rivals — Edo Circuit»: тип, название и видимые ограничения соответствуют активности; исходник и подготовленный файл идентичны SHA-256. Текущая страница ForzaLabs перечисляет Spring и эту активность. Месячное доказательство сохранено без изменения. SHA-256: `a13089ebe7a313d864144186b744b3cb6a595005b415b9bc1168e113acce23ed`.
+
+
+## Живой редакционный аудит — 2026-12-02T06:02:11+07:00
+
+Официальный Playlist подтверждает City Life Spring 26.11–03.12; канонический интервал до 2026-12-03T21:30:00+07:00, переход не требуется. lastContentUpdate не менялся. Series 8 Horizon Holidays — будущий анонс.
+
+- `fandom_series_category`: unavailable — Категория заблокирована robots.txt; поиск не подтвердил текущую страницу на Fandom. https://forza.fandom.com/wiki/Category:Series_(FH6)
+- `fandom_current`: unavailable — Главная вернула HTTP 402; поиск актуальной страницы Fandom не подтвердил её. https://forza.fandom.com/
+- `forza_playlist`: checked — Официальная шапка City Life Spring 26.11–03.12; таблица перечисляет семь Daily, события и ограничения. В Weekly таблица указывает 2022 Wuling Hongguang Mini EV, тогда как текущая игровая плитка и Reddit указывают 2013 Wuling Sunshine S; конфликт сохранён. https://forza.net/fh6playlists
+- `forza_news`: checked — Официальный анонс City Life: серия началась 5 ноября, весенняя награда Hillman Imp. https://forza.net/news/forza-horizon-6-series-7
+- `forza_support_release_notes`: checked — Обновление 30 ноября исправляет отображение местоположения сундука для владельцев Treasure Map; Series 8 — будущий анонс. https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026
+- `forza_support_known_issues`: checked — Страница открыта; совпадения Festival Playlist в доступном тексте не найдены. https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues
+- `forza_forums_official`: no_current_item — Заданный официальный тег перенаправлен на общую страницу форумов; текущего объявления Spring не обнаружено. https://forza.net/forums
+- `reddit_forzahorizon`: checked — Spring breakdown текущей недели: награды, категория Total Muscle и события. https://www.reddit.com/r/ForzaHorizon/comments/1y618vt/fh6_series_7_spring_breakdown_and_rewards/
+- `reddit_forzahorizon6`: checked — Гайд Spring 26.11–03.12 содержит все семь Daily с датами, фото и сундук; рекомендации сообщества. https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/
+- `reddit_forza`: checked — Spring Information Thread: семь Daily, каждое действует семь дней с 14:30 UTC, сброс 3 декабря 14:30 UTC. https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/
+- `reddit_forzatune`: no_current_item — Открыта лента со старым кэшем; отдельный поиск City Life Spring не подтвердил текущий пост в этом сообществе. https://www.reddit.com/r/ForzaTune/
+- `forza_horizon_hub`: checked — Каталог и карта доступны, но главная по-прежнему называет Series 6; не подтверждает текущую неделю. https://forzahorizonhub.com/
+- `forza_labs_collector`: checked — Чеклист показывает 657 автомобилей; не подтверждает решение текущего сундука. https://forza.labsgg.com/collector-tool
+- `forza_labs_map`: checked — Карта содержит категории фото и объектов, но не подтверждает положение текущего сундука. https://forza.labsgg.com/interactive-map
+- `escorenews_fh6`: unavailable — Раздел не открылся, поиск не подтвердил гайд текущей Spring. https://escorenews.com/en/games/forza-horizon-6
+- `dungg_playlist`: unavailable — Плейлист вернул cache miss; поиск нашёл канал и старые выпуски, текущий Spring Series 7 не подтвердил. https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF
+
+Официальный Playlist и Information Thread подтверждают все семь Daily; даты также сверены с Spring guide. ForzaLabs показывает текущую Spring и названия сохранённых плиток: https://forza.labsgg.com/series/details . Все 13 изображений осмотрены; проверены обе файловые копии. Скрипт visual evidence: VISUAL_QUEUE_STATUS=READY.
+
+- `activity_01_weekly`: Осмотрена полная плитка «Ray of Sunshine»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `76fe71a65ac127681a45ac02c01d8b027d38987342735f6ace89bbd5c6c95b47`.
+- `activity_02_daily`: Текстовый Daily без публичной плитки; семь условий сверены с официальным Playlist и датированным Spring guide. SHA-256: `None`.
+- `activity_03_photo`: Осмотрена полная плитка «#RadioCarCar»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `da697c1ec3ac3c210cf1dc5a465e027a5860e2bac83d0c22c763ac196e2a7357`.
+- `activity_04_treasure`: Осмотрена полная плитка «Tokyo City Region»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `ebe9c113348f3ed0a4171f0cc34958549b94b4dbd1419716e696985bda56964e`.
+- `activity_05_championship`: Осмотрена полная плитка «Beam Me Up»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `f3c835a9412437656a13ee1327a33793cfc178d465aea1852fa60264f0fb259d`.
+- `activity_06_championship`: Осмотрена полная плитка «You’re doing G-R8»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `1dc800c257f095c3dfce5dd52ff04a46bc28409d84f6d3910fbf6edc1d6fb5ba`.
+- `activity_07_championship`: Осмотрена полная плитка «Streets Ahead»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `e79a5475cb75e6260f7ea0efd210daf9efb4a0310cd360ec93589574ceab038b`.
+- `activity_08_time_attack`: Осмотрена полная плитка «Soni Time Attack»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `2c5f990033a8b34307965d81c58cc0d16932329d0acb853dba28d78259e5ada6`.
+- `activity_09_speed_trap`: Осмотрена полная плитка «Shibuya Crossing»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `69ef07f740157457838273e8cee6387eddfb6f35f5d191b8fb3f83065b608482`.
+- `activity_10_speed_zone`: Осмотрена полная плитка «Ocean Highway»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `c9aadaf7a2599d9f01af47107e215bd0dab87f4691c2b93ae949149383e845e5`.
+- `activity_11_trial`: Осмотрена полная плитка «Torque of the Town»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `bb447ba0c1904a0e47692433661b5a4364b32766a1eaa4b7ec0516e44d242a2c`.
+- `activity_12_horizon_play`: Осмотрена полная плитка «City Break»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. SHA-256: `ae2e4e673fd4e8cb5f02999adae1efd50a90a2a747637afe536c5446a753109b`.
+- `activity_13_monthly_rivals`: Осмотрена полная плитка «Monthly Rivals — Shimanoyama Circuit»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячное доказательство сохранено без изменений. SHA-256: `fbac22d57b3d912cb4f699e12d2d5fbd3c71f01b623f16e9687bae2dc97ef5b4`.
+- `activity_14_monthly_rivals`: Осмотрена полная плитка «Monthly Rivals — Edo Circuit»: название и тип соответствуют Spring на ForzaLabs; исходник и подготовленный файл идентичны SHA-256. Месячное доказательство сохранено без изменений. SHA-256: `a13089ebe7a313d864144186b744b3cb6a595005b415b9bc1168e113acce23ed`.
