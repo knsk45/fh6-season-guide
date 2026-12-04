@@ -7097,3 +7097,76 @@ ForzaLabs перечисляет Spring, все 13 отдельных плито
 - https://forza.labsgg.com/series/details identifies City Life Spring and displays the named weekly, photo, treasure, championship, PR, Trial, Horizon Play and two Monthly Rivals images. Inspected all 13 prepared activity tiles as a contact sheet: visible titles, type and content match each named activity; each source and prepared file exists and their SHA-256 bytes match. Daily is text-only with no image. Shimanoyama and Edo remain the same City Life monthly events in the Spring Information Thread, notwithstanding the December calendar date; their evidence bytes remain unchanged.
 - Known-issues page checked; search for Festival Playlist returned no match. Support 30 November patch says Treasure Map chest visibility fixed and photo challenge clues added; no change to these card facts inferred. Horizon Hub provides car list, playlist and Japan map; ForzaLabs collector lists 657 cars and map lists PR, treasure and photo markers. r/ForzaTune search found no verified City Life Spring tuning post. Escorenews search found no verified current-week guide and its configured page was inaccessible. DungG configured playlist was inaccessible and search did not establish a current-week video. Fandom configured pages were blocked by robots, so no current Fandom publication could be verified.
 - Official https://forza.net/news/forza-horizon-6-series-8 is a preview: Horizon Holidays begins 3 December 14:30 UTC, after the current 21:30 +07 deadline. No rollover in this audit. No lastContentUpdate change or publication was performed.
+
+## 2026-12-04 06:01 +07 — редакционный аудит остановлен: официальный Playlist не обновлён
+
+Канонический City Life Spring закончился 2026-12-03T21:30:00+07:00. На момент проверки официальный https://forza.net/fh6playlists всё ещё показывает заголовок City Life Spring, 26 ноября — 3 декабря, и события до 3 декабря. https://forza.net/news/forza-horizon-6-series-8 объявляет начало Horizon Holidays 3 декабря в 14:30 UTC, а свежий https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/ описывает Series 8 Summer и сброс 10 декабря. Однако текущая официальная Playlist не подтверждает активную неделю. По явному условию задания rollover и полноценный аудит финального состояния заблокированы; истёкший таймер и анонс сами по себе не считаются подтверждением. Повторить получение официальной Playlist после обновления и завершить проверку всех источников и визуалов. Каноническое состояние и lastContentUpdate не менялись; editor-audit.json не создавался.
+
+Предварительные живые проверки источников (не завершённый аудит):
+- `fandom_series_category`, `fandom_current`: обе страницы недоступны через веб-инструмент, robots.txt.
+- `forza_playlist`: получен устаревший City Life Spring; не подтверждает активный сезон.
+- `forza_news`: раздел получен; официальный анонс Series 8 указан выше.
+- `forza_support_release_notes`: заданный раздел недоступен через веб-инструмент; актуальность патча в этом запуске не установлена.
+- `forza_support_known_issues`: заданная страница получена; предметная сверка текущей недели не завершена.
+- `forza_forums_official`: тег перенаправляет на страницу закрытия форумов.
+- `reddit_forzahorizon`: свежий Summer breakdown https://www.reddit.com/r/ForzaHorizon/comments/1ybu495/fh6_series_8_summer_breakdown_and_rewards/ получен.
+- `reddit_forzahorizon6`: свежий Summer guide https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/ получен; рекомендации не перенесены в состояние.
+- `reddit_forza`: свежий Summer Information Thread указан выше; условия не перенесены до подтверждения Playlist.
+- `reddit_forzatune`: лента получена из старого кэша; текущий тематический пост в этом запуске не подтверждён.
+- `forza_horizon_hub`: главная получена; проверка текущей недели не завершена.
+- `forza_labs_collector`, `forza_labs_map`: страницы получены, проверка применимости к текущим активностям не завершена.
+- `escorenews_fh6`, `dungg_playlist`: заданные страницы недоступны через веб-инструмент; актуальные публикации не подтверждены.
+
+Визуалы и monthly evidence сохранённого Spring не удалялись и не переносились. Проверка финальных активностей и их SHA-256 не проводилась, поскольку финальный сезон не подтверждён. Предварительные результаты и старые снимки не являются готовым аудитом.
+
+## 2026-12-04 06:02 +07 — повторная проверка блокировки редакционного аудита
+
+Повторно получен официальный Playlist https://forza.net/fh6playlists: заголовок и инструкция по поиску по-прежнему называют City Life Spring 26 ноября — 3 декабря. Канонический интервал Spring: 2026-11-26T21:30:00+07:00 — 2026-12-03T21:30:00+07:00; он истёк. Официальная новость https://forza.net/news/forza-horizon-6-series-8 описывает Horizon Holidays с 3 декабря и Summer Datsun до 10 декабря, а https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/ описывает Summer до 10 декабря, но текущая официальная Playlist всё ещё не подтверждает смену недели. По явному условию задания активный сезон не подтверждён: rollover, итоговый аудит активностей и editor-audit.json не выполнялись. Повторить получение официальной Playlist после её обновления; предварительные результаты источников выше не являются завершённым аудитом. Состояние, изображения и lastContentUpdate не менялись.
+
+## 2026-12-04 06:02 +07 — повторная живая проверка официального Playlist
+
+В текущем запуске повторно открыта https://forza.net/fh6playlists: заголовок по-прежнему «City Life - Spring season (November 26 - December 3)», а инструкция на странице относит события к сроку до 3 декабря. Каноническое состояние заканчивается 2026-12-03T21:30:00+07:00, то есть уже истекло. Официальная новость https://forza.net/news/forza-horizon-6-series-8 описывает Summer Horizon Holidays 3–10 декабря, но по требованию этого задания сама текущая страница Playlist должна подтвердить активную неделю. Она этого пока не делает. Поэтому сезон не подтверждён, rollover и итоговая проверка новых карточек не выполнены, editor-audit.json не создан; состояние и lastContentUpdate не менялись. Результаты предыдущих проверок не выдаются за свежий полный аудит.
+
+## 2026-12-05 06:01 +07 — живой редакционный аудит начат
+
+- `forza_playlist`: https://forza.net/fh6playlists получен в этом запуске; заголовок Horizon Holidays — Summer, 3–10 декабря, инструкция указывает события до 10 декабря. Канонический Spring закончился 3 декабря в 21:30 +07; официальная Playlist теперь подтверждает смену.
+- `forza_news`: https://forza.net/news/forza-horizon-6-series-8 получена в этом запуске; анонс Horizon Holidays подтверждает начало 3 декабря в 14:30 UTC. Проверка остальных источников и итоговых активностей продолжается; это ещё не завершённый аудит.
+- `reddit_forzahorizon`: https://www.reddit.com/r/ForzaHorizon/comments/1ybu495/fh6_series_8_summer_breakdown_and_rewards/ — свежий Summer breakdown, семь дней и Yukimi Monthly Rivals; текущие рекомендации в комментариях.
+- `reddit_forzahorizon6`: https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/ — свежий Summer guide с событиями и кодами; EventLab 210 885 952.
+- `reddit_forza`: https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/ — Summer, сброс 10 декабря 14:30 UTC, главы Corrado и семь Daily. Последний Daily конфликтует с официальным Playlist: Information Thread говорит Beat a Rival's Ghost, Playlist — Bank a 10,000 Point Skill Chain; требуется дальнейшая проверка.
+- `forza_support_release_notes`: заданный раздел недоступен, но получен https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026 — патч Series 8/9, исправление отображения Treasure Map и сезонная награда Datsun.
+- `forza_support_known_issues`: https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues получена; совпадений Festival в доступном тексте нет.
+- `forza_forums_official`: https://forums.forza.net/tag/official-info/1731 перенаправляет на https://forza.net/forums с сообщением о закрытии форума.
+- `fandom_series_category`, `fandom_current`: обе заданные страницы недоступны через веб-инструмент.
+- `reddit_forzatune`: https://www.reddit.com/r/ForzaTune/ получена устаревшая лента; поиск не подтвердил отдельный текущий Summer пост.
+- `forza_horizon_hub`: https://forzahorizonhub.com/ получена; каталог, карта и ссылки на Playlist, не использована как подтверждение условий.
+- `forza_labs_collector`, `forza_labs_map`: https://forza.labsgg.com/collector-tool и https://forza.labsgg.com/interactive-map получены; каталог и карта, не доказывают условия недели.
+- `escorenews_fh6`: https://escorenews.com/en/games/forza-horizon-6 недоступна, поиск не подтвердил текущий гайд.
+- `dungg_playlist`: заданный плейлист недоступен; поиск обнаружил https://www.youtube.com/watch?v=CkDZp4l8R74, DungG Summer Series 8 от 3 декабря, с разделами событий; отдельное видео при открытии недоступно, его содержимое не проверено.
+- ForzaLabs https://forza.labsgg.com/series/details показывает текущую Summer и подписанные изображения событий, включая Yukimi Circuit и #OpelSights; визуальная проверка оригинальных плиток ещё не завершена.
+
+## 2026-12-05T06:04:41+07:00 — итоговая редакционная проверка Series 8 Summer
+
+Официальная Playlist подтверждает интервал 03–10.12; итоговое состояние содержит 15 активностей. Script rollover сохранил старое состояние в data/history/2026-11-26-series-07-spring.json. Новая месячная активность Yukimi отличается от прежних Shimanoyama и Edo, их исходные файлы оставлены на месте. lastContentUpdate не менялся.
+
+Конфликты: Daily 09.12 — официальный Playlist указывает цепочку 10 000 очков, три текущих Reddit-источника указывают Rival ghost; в карточке условие оставлено неподтверждённым. EventLab: официальный Playlist называет New Doll Outfit, два сообщества Winter Dress. Super Hatchy: официальный Playlist и два гайда указывают 2001 Integra Type R, breakdown — 2023 Integra A-Spec. Уточнения перечислены в openItems.
+
+Проверена каждая активность финального состояния. ForzaLabs https://forza.labsgg.com/series/details публикует изображения с соответствующими названиями, включая Yukimi; ссылки CDN проверены, но получение изображений веб-инструментом не удалось, а локальный DNS не разрешает cdn.sanity.io. Поэтому изображение не осмотрено и не сохранено; ни одну ссылку не выдали за проверенную плитку. Для 14 недостающих визуалов нужны необработанные полные игровые плитки. Daily остаётся текстовым.
+
+- `activity_01_weekly` — Corrado Adventure: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_02_daily` — 7 ежедневных заданий: Daily без изображения; шесть условий совпадают с официальным Playlist и Reddit, седьмое конфликтует.
+- `activity_03_photo` — #OpelSights: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_04_treasure` — Shimanoyama Region: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_05_eventlab` — Tokyo Tower Takeover: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_06_championship` — It’s Super Hatchy!: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_07_championship` — Playing Fir Real: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_08_time_attack` — Yukimi Time Attack: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_09_drift_attack` — Yukimi Drift Attack: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_10_danger_sign` — Stadium Jump: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_11_speed_trap` — Lake View: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_12_speed_zone` — Farmland Curve: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_13_trial` — Sleighing It!: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_14_horizon_play` — Mini Games: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+- `activity_15_monthly_rivals` — Monthly Rivals — Yukimi Circuit: точная плитка не получена и не проверена; sourceImage и image пусты, SHA-256 отсутствует.
+
+Точное положение сундука не установлено. Content-only проверка rollover: STRUCTURE_OK, 15 карточек, 18 открытых полей. После уточнения конфликтов канонический state изменён; generated Markdown должен быть обновлён супервизором при сборке.

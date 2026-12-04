@@ -3,72 +3,76 @@
 
 [i]Ссылка на сводку GitHub размещена в описании руководства выше; там есть карты и скриншоты.[/i]
 
-[h1]Series 7 'City Life' — Весна[/h1]
-[b]До:[/b] 03.12.2026 21:30 (Красноярск) · [b]Активностей:[/b] 14
+[h1]Series 8 'Horizon Holidays' — Лето[/h1]
+[b]До:[/b] 10.12.2026 21:30 (Красноярск) · [b]Активностей:[/b] 15
 [b]Основная сводка проверяется ежедневно; точное время последней проверки указано в полной версии.[/b]
 [i]Коды тюнингов собраны по свежим материалам сообщества и не проверены автором руководства в игре.[/i]
 
-[h2]01. Ray of Sunshine · 5[/h2]
-На 2013 Wuling Sunshine S: владейте автомобилем и проедьте на нём; установите обвес; победите на Edo Circuit; сфотографируйте автомобиль у дома Soko 78. Награда: 150 000 CR.
-[b]Авто:[/b] 2013 Wuling Sunshine S: 100 060 745
+[h2]01. Corrado Adventure · 5[/h2]
+На 1995 Volkswagen Corrado VR6: владейте автомобилем и проедьте на нём; потратьте 20 000 CR на улучшения; получите 5 звёзд на Speed Trap; доедьте от Shimanoyama Daytrip Sign Up до фестиваля за 2 минуты. Награда: 150 000 CR.
+[b]Авто:[/b] 1995 Volkswagen Corrado VR6: 132 285 101
 
 [h2]02. 7 ежедневных заданий · 7 (1 в день)[/h2]
-• 26.11: получите Daredevil Skill.
-• 27.11: завершите Street Race.
-• 28.11: получите хотя бы 1 звезду в Speed Zone.
-• 29.11: получите 3 Landscaping Skills.
-• 30.11: посигнальте.
-• 01.12: купите автомобиль на вторичном рынке.
-• 02.12: получите хотя бы 1 звезду в Danger Sign.
+• 03.12: получите 3 Wreckage Skills.
+• 04.12: купите автомобиль на вторичном рынке.
+• 05.12: завершите круг Time Attack.
+• 06.12: завершите заезд на Drag Meet.
+• 07.12: получите хотя бы 1 звезду в Drift Zone.
+• 08.12: завершите Dirt Race.
+• 09.12: условие уточняется: источники расходятся.
 Награда: 20 000 CR за задание.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]03. #RadioCarCar · 2[/h2]
-Сфотографируйте любой Ariel у Tokyo Tower. Награда: эмоция Ring Ring.
+[h2]03. #OpelSights · 2[/h2]
+Сфотографируйте 1984 Opel Manta 400 в Narai-Juku. Награда: эмоция What’s Inside.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]04. Tokyo City Region · 3[/h2]
-Следуйте фото-подсказке и найдите сокровище в Tokyo City Region. Награда: 100 000 CR.
+[h2]04. Shimanoyama Region · 3[/h2]
+Следуйте фото-подсказке и найдите сокровище в Shimanoyama Region. Награда: 100 000 CR.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]05. Beam Me Up · 5[/h2]
-Road: BMW, A 700. Highway Circuit, Edamame Circuit, Irokawa Circuit. Награда: 2020 Audi R8 V10 performance.
-[b]Авто:[/b] 2014 BMW M4 Coupé: 783 340 423
-
-[h2]06. You’re doing G-R8 · 5[/h2]
-Road: Audi R8, S1 800. Coastline Sprint, Ito Sprint, Satta Sprint. Награда: 150 000 CR.
-[b]Авто:[/b] 2020 Audi R8 V10 performance: 742 947 364
-
-[h2]07. Streets Ahead · 5[/h2]
-Street: Honda и Acura, B 600. Minami Chase, Shuto Charge, Daikoku Chase. Награда: 2021 Lexus LC 500.
-[b]Авто:[/b] 1991 Honda Beat: 168 979 056
-
-[h2]08. Soni Time Attack · 3[/h2]
-1994 Subaru Vivio RX-R, B 600; 58,000 с или быстрее. Награда: Wheelspin.
-[b]Авто:[/b] 1994 Subaru Vivio RX-R: 164 232 906
-
-[h2]09. Shibuya Crossing · 2[/h2]
-1994 Subaru Vivio RX-R, B 600; 130 mph (209,2 км/ч). Награда: Wheelspin.
-[b]Авто:[/b] 1994 Subaru Vivio RX-R: 164 232 906
-
-[h2]10. Ocean Highway · 2[/h2]
-1994 Subaru Vivio RX-R, B 600; 135 mph (217,3 км/ч). Награда: Wheelspin.
-[b]Авто:[/b] 1994 Subaru Vivio RX-R: 164 232 906
-
-[h2]11. Torque of the Town · 10[/h2]
-Street: Total Muscle, A 700. Tokyo City Docks Charge, River Descent, Matsumi Climb. Награда: 2021 Hennessey Venom F5.
-[b]Авто:[/b] 2024 Chevrolet Camaro ZL1: 100 986 561
-
-[h2]12. City Break · 3[/h2]
-Получите 3 Ultimate Clean Racing Skills в Horizon Racing. Награда: гудок Pedestrian Crossing Cuckoo.
+[h2]05. Tokyo Tower Takeover · 5[/h2]
+EventLab: Eclectic Domestics, класс без ограничений. Награда: одежда.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]13. Monthly Rivals — Shimanoyama Circuit · 4 за серию[/h2]
-Shimanoyama Circuit: 2016 Honda S660 Alpha. Награда: Super Wheelspin.
+[h2]06. It’s Super Hatchy! · 5[/h2]
+Street: Super Hot Hatch, B 600. Festival Chase, Shimanoyama Charge, River Descent. Награда: Acura Integra.
+[b]Авто:[/b] 2013 Mercedes-Benz A 45 AMG: 947 984 645
+
+[h2]07. Playing Fir Real · 5[/h2]
+Road: Track Toys, S1 800. Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit. Награда: 2010 BMW M3 GTS.
+[b]Авто:[/b] 2008 Dodge Viper SRT-10 ACR: 183 618 740
+
+[h2]08. Yukimi Time Attack · 3[/h2]
+Extreme Track Toys, S2 900; 01:00,000 или быстрее. Награда: Wheelspin.
+[b]Авто:[/b] 2020 Lamborghini Essenza SCV12: 109 854 576
+
+[h2]09. Yukimi Drift Attack · 3[/h2]
+Drift Cars, S1 800; 120 000 очков. Награда: Wheelspin.
+[b]Авто:[/b] 1995 Formula Drift #34 Toyota Supra MkIV: 118 789 997
+
+[h2]10. Stadium Jump · 2[/h2]
+Unlimited Offroad, A 700; 260 м. Награда: Wheelspin.
+[b]Авто:[/b] 2016 Jeep Trailcat: 174 603 628
+
+[h2]11. Lake View · 2[/h2]
+Unlimited Offroad, A 700; 85 mph (136,8 км/ч). Награда: Wheelspin.
+[b]Авто:[/b] 2016 Jeep Trailcat: 174 603 628
+
+[h2]12. Farmland Curve · 2[/h2]
+Unlimited Offroad, A 700; 80 mph (128,7 км/ч). Награда: Wheelspin.
+[b]Авто:[/b] 2016 Jeep Trailcat: 174 603 628
+
+[h2]13. Sleighing It! · 10[/h2]
+Dirt: Modern Rally, B 600. Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble. Награда: 1984 Opel Manta 400.
+[b]Авто:[/b] 2011 Subaru WRX STI: 513 969 894
+
+[h2]14. Mini Games · 3[/h2]
+Завершите любой Horizon Stunt Party. Награда: Traditional Fox Mask.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]14. Monthly Rivals — Edo Circuit · 4 за серию[/h2]
-Edo Circuit: 2025 Ford Mustang GTD. Награда: Super Wheelspin.
+[h2]15. Monthly Rivals — Yukimi Circuit · 4 за серию[/h2]
+Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Награда: Super Wheelspin.
 [b]Авто:[/b] Тюнинг не требуется.
 
 [b]Добавьте руководство Steam в избранное:[/b] оно обновляется вместе с Festival Playlist. Карты и уточнения локаций — в сводке GitHub по ссылке в описании руководства выше.

@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "season": {
+    "seriesNumber": 7,
+    "seriesSlug": "07",
+    "seriesName": "City Life",
+    "season": "spring",
+    "seasonDisplay": "Весна",
+    "startAt": "2026-11-26T21:30:00+07:00",
+    "endAt": "2026-12-03T21:30:00+07:00",
+    "reportTitle": "Forza Horizon 6: Series 7 «City Life» — Весна",
+    "archiveFile": "seasons/2026-11-26-series-07-spring.md",
+    "assetsDirectory": "reports/assets/series-07-spring",
+    "fandomUrl": "https://forza.fandom.com/wiki/Category:Series_(FH6)",
+    "officialPlaylistUrl": "https://forza.net/fh6playlists",
+    "expectedCardCount": 14,
+    "expectedDailyItems": 7,
+    "maxPublicHtmlBytes": 200000
+  },
+  "lastContentUpdate": "2026-12-03T06:02:29+07:00",
+  "activities": [
+    {
+      "id": "activity_01_weekly",
+      "number": "01",
+      "kind": "weekly",
+      "title": "Ray of Sunshine",
+      "points": "5",
+      "conditionHtml": "На 2013 Wuling Sunshine S: владейте автомобилем и проедьте на нём; установите обвес; победите на Edo Circuit; сфотографируйте автомобиль у дома Soko 78. Награда: 150 000 CR.",
+      "howHtml": "Выполняйте главы по порядку.",
+      "tuneHtml": "2013 Wuling Sunshine S: 100 060 745",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/e9cbc7e7d54f185d4a37abcb18862116ea2b4eb9-883x1417.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "community",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_02_daily",
+      "number": "02",
+      "kind": "daily",
+      "title": "7 ежедневных заданий",
+      "points": "7 (1 в день)",
+      "conditionHtml": "<ol><li><strong>26.11:</strong> получите Daredevil Skill.</li><li><strong>27.11:</strong> завершите Street Race.</li><li><strong>28.11:</strong> получите хотя бы 1 звезду в Speed Zone.</li><li><strong>29.11:</strong> получите 3 Landscaping Skills.</li><li><strong>30.11:</strong> посигнальте.</li><li><strong>01.12:</strong> купите автомобиль на вторичном рынке.</li><li><strong>02.12:</strong> получите хотя бы 1 звезду в Danger Sign.</li></ol>Награда: 20 000 CR за задание.",
+      "howHtml": "Каждое задание открывается в указанный день в 21:30 Asia/Krasnoyarsk и доступно 7 дней.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "",
+        "sourceImage": "",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "",
+        "sourceLabel": "Daily: только текст."
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "not_applicable"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_03_photo",
+      "number": "03",
+      "kind": "photo",
+      "title": "#RadioCarCar",
+      "points": "2",
+      "conditionHtml": "Сфотографируйте любой Ariel у Tokyo Tower. Награда: эмоция Ring Ring.",
+      "howHtml": "Откройте фоторежим у башни.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/8156d232b5d1017e66e0ca31985927f747592b8c-884x1415.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_04_treasure",
+      "number": "04",
+      "kind": "treasure",
+      "title": "Tokyo City Region",
+      "points": "3",
+      "conditionHtml": "Следуйте фото-подсказке и найдите сокровище в Tokyo City Region. Награда: 100 000 CR.",
+      "howHtml": "В центре Токио направляйтесь к побережью, не доезжая до главной автомагистрали. Найдите крытый проход между зданиями возле Dango Mascot: сундук стоит посередине прохода. Разбейте его.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://traxion.gg/how-to-complete-the-series-7-week-4-tokyo-city-region-treasure-hunt-in-forza-horizon-6/\" target=\"_blank\" rel=\"noopener noreferrer\">Traxion · Treasure Hunt</a>",
+      "visual": {
+        "image": "activity_04_treasure-tile.png",
+        "sourceImage": "activity_04_treasure-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/21c6c16b81cbb224e9a23d569597142132eb8691-885x1412.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_05_championship",
+      "number": "05",
+      "kind": "championship",
+      "title": "Beam Me Up",
+      "points": "5",
+      "conditionHtml": "Road: BMW, A 700. Highway Circuit, Edamame Circuit, Irokawa Circuit. Награда: 2020 Audi R8 V10 performance.",
+      "howHtml": "Победите в чемпионате по сумме очков.",
+      "tuneHtml": "2014 BMW M4 Coupé: 783 340 423",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_05_championship-tile.png",
+        "sourceImage": "activity_05_championship-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f947aec777a3e438ccb84c11ecd1e34aafb096a8-882x697.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_06_championship",
+      "number": "06",
+      "kind": "championship",
+      "title": "You’re doing G-R8",
+      "points": "5",
+      "conditionHtml": "Road: Audi R8, S1 800. Coastline Sprint, Ito Sprint, Satta Sprint. Награда: 150 000 CR.",
+      "howHtml": "Победите в чемпионате по сумме очков.",
+      "tuneHtml": "2020 Audi R8 V10 performance: 742 947 364",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/0b3cec0ead97504c98a61e29a8d7bf841678e18a-884x696.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_07_championship",
+      "number": "07",
+      "kind": "championship",
+      "title": "Streets Ahead",
+      "points": "5",
+      "conditionHtml": "Street: Honda и Acura, B 600. Minami Chase, Shuto Charge, Daikoku Chase. Награда: 2021 Lexus LC 500.",
+      "howHtml": "Победите в чемпионате по сумме очков.",
+      "tuneHtml": "1991 Honda Beat: 168 979 056",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_07_championship-tile.png",
+        "sourceImage": "activity_07_championship-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/a85a68ead7a92379471a48d9f848bb8b38a7ef65-884x698.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_08_time_attack",
+      "number": "08",
+      "kind": "time_attack",
+      "title": "Soni Time Attack",
+      "points": "3",
+      "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 58,000 с или быстрее. Награда: Wheelspin.",
+      "howHtml": "Достигните целевого результата.",
+      "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_08_time_attack-tile.png",
+        "sourceImage": "activity_08_time_attack-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/8478c5a99e9584db4dc25bafbdc289f8ac3740fa-881x697.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_09_speed_trap",
+      "number": "09",
+      "kind": "speed_trap",
+      "title": "Shibuya Crossing",
+      "points": "2",
+      "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 130 mph (209,2 км/ч). Награда: Wheelspin.",
+      "howHtml": "Достигните целевого результата.",
+      "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_09_speed_trap-tile.png",
+        "sourceImage": "activity_09_speed_trap-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/9693fdd9c9817f5c07ac6ac75528c9e1eadd0d57-887x698.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_10_speed_zone",
+      "number": "10",
+      "kind": "speed_zone",
+      "title": "Ocean Highway",
+      "points": "2",
+      "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 135 mph (217,3 км/ч). Награда: Wheelspin.",
+      "howHtml": "Достигните целевого результата.",
+      "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_10_speed_zone-tile.png",
+        "sourceImage": "activity_10_speed_zone-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c87209afe46cd817d745efab082725317d678f52-884x697.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_11_trial",
+      "number": "11",
+      "kind": "trial",
+      "title": "Torque of the Town",
+      "points": "10",
+      "conditionHtml": "Street: Total Muscle, A 700. Tokyo City Docks Charge, River Descent, Matsumi Climb. Награда: 2021 Hennessey Venom F5.",
+      "howHtml": "Помогайте команде набрать больше очков, чем ИИ.",
+      "tuneHtml": "2024 Chevrolet Camaro ZL1: 100 986 561",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_11_trial-tile.png",
+        "sourceImage": "activity_11_trial-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/28f59e7facbb5c9ac386e0cbbaa852dcaadf648b-884x1413.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_12_horizon_play",
+      "number": "12",
+      "kind": "horizon_play",
+      "title": "City Break",
+      "points": "3",
+      "conditionHtml": "Получите 3 Ultimate Clean Racing Skills в Horizon Racing. Награда: гудок Pedestrian Crossing Cuckoo.",
+      "howHtml": "Гоняйтесь без столкновений.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_12_horizon_play-tile.png",
+        "sourceImage": "activity_12_horizon_play-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "horizon-play",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/042f50cb382e1643b83baab4fe619c7004295f31-883x698.png",
+        "sourceLabel": "ForzaLabs · City Life Spring · whole tile visually verified 2026-11-27"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_13_monthly_rivals",
+      "number": "13",
+      "kind": "monthly_rivals",
+      "title": "Monthly Rivals — Shimanoyama Circuit",
+      "points": "4 за серию",
+      "conditionHtml": "Shimanoyama Circuit: 2016 Honda S660 Alpha. Награда: Super Wheelspin.",
+      "howHtml": "Запишите чистый круг на указанной трассе.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_13_monthly_rivals-tile.png",
+        "sourceImage": "activity_13_monthly_rivals-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "monthly-rivals",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/b96a16a58e1572e26d93de3d4a80fcc78af5c752-442x350.png",
+        "sourceLabel": "ForzaLabs · City Life Summer · exact whole in-game tile · verified 2026-11-06T07:45:44+07:00 · retained unchanged for same November City Life monthly activity"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_14_monthly_rivals",
+      "number": "14",
+      "kind": "monthly_rivals",
+      "title": "Monthly Rivals — Edo Circuit",
+      "points": "4 за серию",
+      "conditionHtml": "Edo Circuit: 2025 Ford Mustang GTD. Награда: Super Wheelspin.",
+      "howHtml": "Запишите чистый круг на указанной трассе.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · City Life Spring</a> · <a href=\"https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1y61r6n/fh6_series_7_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a>",
+      "visual": {
+        "image": "activity_14_monthly_rivals-tile.png",
+        "sourceImage": "activity_14_monthly_rivals-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "monthly-rivals",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/34a7c8138d54eb16e936b21d40c2de27e5d8bbd1-443x350.png",
+        "sourceLabel": "ForzaLabs · City Life Summer · exact whole in-game tile · verified 2026-11-06T07:45:44+07:00 · retained unchanged for same November City Life monthly activity"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    }
+  ],
+  "locales": {
+    "en": {
+      "reportTitle": "Forza Horizon 6: Series 7 “City Life” — Spring",
+      "seasonDisplay": "Spring",
+      "activities": {
+        "activity_01_weekly": {
+          "title": "Ray of Sunshine",
+          "points": "5",
+          "conditionHtml": "In the 2013 Wuling Sunshine S: own and drive it, install a body kit, win Edo Circuit, and photograph it at the Soko 78 Player House. Reward: 150,000 CR.",
+          "howHtml": "Complete the chapters in order.",
+          "tuneHtml": "2013 Wuling Sunshine S: 100 060 745"
+        },
+        "activity_02_daily": {
+          "title": "7 Daily Challenges",
+          "points": "7 (1 per day)",
+          "conditionHtml": "<ol><li><strong>Nov 26:</strong> earn a Daredevil Skill.</li><li><strong>Nov 27:</strong> complete a Street Race.</li><li><strong>Nov 28:</strong> earn at least 1 star from Speed Zones.</li><li><strong>Nov 29:</strong> earn 3 Landscaping Skills.</li><li><strong>Nov 30:</strong> beep your horn.</li><li><strong>Dec 1:</strong> purchase an Aftermarket Car.</li><li><strong>Dec 2:</strong> earn at least 1 star from Danger Signs.</li></ol>Reward: 20,000 CR per challenge.",
+          "howHtml": "Each challenge opens at 14:30 UTC on its listed day and remains available for 7 days.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_03_photo": {
+          "title": "#RadioCarCar",
+          "points": "2",
+          "conditionHtml": "Photograph any Ariel at Tokyo Tower. Reward: Ring Ring emote.",
+          "howHtml": "Use photo mode at the tower.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_04_treasure": {
+          "title": "Tokyo City Region",
+          "points": "3",
+          "conditionHtml": "Follow the photo clue to find the treasure in Tokyo City Region. Reward: 100,000 CR.",
+          "howHtml": "In central Tokyo, head toward the waterfront but stop before the main highway. Find the covered walkway between buildings near the Dango Mascot; smash the chest in the middle of the walkway.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_05_championship": {
+          "title": "Beam Me Up",
+          "points": "5",
+          "conditionHtml": "Road: BMW, A 700. Highway Circuit, Edamame Circuit, Irokawa Circuit. Reward: 2020 Audi R8 V10 performance.",
+          "howHtml": "Win the championship on total points.",
+          "tuneHtml": "2014 BMW M4 Coupé: 783 340 423"
+        },
+        "activity_06_championship": {
+          "title": "You’re doing G-R8",
+          "points": "5",
+          "conditionHtml": "Road: Audi R8, S1 800. Coastline Sprint, Ito Sprint, Satta Sprint. Reward: 150,000 CR.",
+          "howHtml": "Win the championship on total points.",
+          "tuneHtml": "2020 Audi R8 V10 performance: 742 947 364"
+        },
+        "activity_07_championship": {
+          "title": "Streets Ahead",
+          "points": "5",
+          "conditionHtml": "Street: Honda and Acura, B 600. Minami Chase, Shuto Charge, Daikoku Chase. Reward: 2021 Lexus LC 500.",
+          "howHtml": "Win the championship on total points.",
+          "tuneHtml": "1991 Honda Beat: 168 979 056"
+        },
+        "activity_08_time_attack": {
+          "title": "Soni Time Attack",
+          "points": "3",
+          "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 58.000 seconds or faster. Reward: Wheelspin.",
+          "howHtml": "Reach the target.",
+          "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906"
+        },
+        "activity_09_speed_trap": {
+          "title": "Shibuya Crossing",
+          "points": "2",
+          "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 130 mph (209.2 km/h). Reward: Wheelspin.",
+          "howHtml": "Reach the target.",
+          "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906"
+        },
+        "activity_10_speed_zone": {
+          "title": "Ocean Highway",
+          "points": "2",
+          "conditionHtml": "1994 Subaru Vivio RX-R, B 600; 135 mph (217.3 km/h). Reward: Wheelspin.",
+          "howHtml": "Reach the target.",
+          "tuneHtml": "1994 Subaru Vivio RX-R: 164 232 906"
+        },
+        "activity_11_trial": {
+          "title": "Torque of the Town",
+          "points": "10",
+          "conditionHtml": "Street: Total Muscle, A 700. Tokyo City Docks Charge, River Descent, Matsumi Climb. Reward: 2021 Hennessey Venom F5.",
+          "howHtml": "Help your team outscore the AI.",
+          "tuneHtml": "2024 Chevrolet Camaro ZL1: 100 986 561"
+        },
+        "activity_12_horizon_play": {
+          "title": "City Break",
+          "points": "3",
+          "conditionHtml": "Earn 3 Ultimate Clean Racing Skills in Horizon Racing. Reward: Pedestrian Crossing Cuckoo horn.",
+          "howHtml": "Race without collisions.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_13_monthly_rivals": {
+          "title": "Monthly Rivals — Shimanoyama Circuit",
+          "points": "4 per Series",
+          "conditionHtml": "Shimanoyama Circuit: 2016 Honda S660 Alpha. Reward: Super Wheelspin.",
+          "howHtml": "Post a clean lap on the specified circuit.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_14_monthly_rivals": {
+          "title": "Monthly Rivals — Edo Circuit",
+          "points": "4 per Series",
+          "conditionHtml": "Edo Circuit: 2025 Ford Mustang GTD. Reward: Super Wheelspin.",
+          "howHtml": "Post a clean lap on the specified circuit.",
+          "tuneHtml": "No tune required."
+        }
+      }
+    }
+  },
+  "openItems": []
+}

@@ -3,66 +3,70 @@
 
 [i]The GitHub report link is in the guide overview above; it includes maps and screenshots.[/i]
 
-[h1]Series 7 'City Life' — Spring[/h1]
-[b]Ends:[/b] 03.12.2026 21:30 (Krasnoyarsk) · [b]Activities:[/b] 14
+[h1]Series 8 'Horizon Holidays' — Summer[/h1]
+[b]Ends:[/b] 10.12.2026 21:30 (Krasnoyarsk) · [b]Activities:[/b] 15
 [b]The full report is checked daily; see the link above for the exact verification time.[/b]
 [i]Tune codes come from current community material and have not been tested in-game by this guide author.[/i]
 
-[h2]01. Ray of Sunshine · 5[/h2]
-In the 2013 Wuling Sunshine S: own and drive it, install a body kit, win Edo Circuit, and photograph it at the Soko 78 Player House. Reward: 150,000 CR.
-[b]Car:[/b] 2013 Wuling Sunshine S: 100 060 745
+[h2]01. Corrado Adventure · 5[/h2]
+In the 1995 Volkswagen Corrado VR6: own and drive it, spend 20,000 CR on upgrades, earn 5 Speed Trap stars, and drive from Shimanoyama Daytrip Sign Up to the Festival Site within 2 minutes. Reward: 150,000 CR.
+[b]Car:[/b] 1995 Volkswagen Corrado VR6: 132 285 101
 
 [h2]02. 7 Daily Challenges · 7 (1 per day)[/h2]
-• Nov 26: earn a Daredevil Skill.
-• Nov 27: complete a Street Race.
-• Nov 28: earn at least 1 star from Speed Zones.
-• Nov 29: earn 3 Landscaping Skills.
-• Nov 30: beep your horn.
-• Dec 1: purchase an Aftermarket Car.
-• Dec 2: earn at least 1 star from Danger Signs.
+• Dec 3: earn 3 Wreckage Skills.
+• Dec 4: purchase an Aftermarket Car.
+• Dec 5: complete a Time Attack lap.
+• Dec 6: complete a Drag Meet run.
+• Dec 7: earn at least 1 Drift Zone star.
+• Dec 8: complete a Dirt Race.
+• Dec 9: condition pending: sources conflict.
 Reward: 20,000 CR per challenge.
 
-[h2]03. #RadioCarCar · 2[/h2]
-Photograph any Ariel at Tokyo Tower. Reward: Ring Ring emote.
+[h2]03. #OpelSights · 2[/h2]
+Photograph the 1984 Opel Manta 400 at Narai-Juku. Reward: What’s Inside emote.
 
-[h2]04. Tokyo City Region · 3[/h2]
-Follow the photo clue to find the treasure in Tokyo City Region. Reward: 100,000 CR.
+[h2]04. Shimanoyama Region · 3[/h2]
+Follow the photo clue to find the treasure in Shimanoyama Region. Reward: 100,000 CR.
 
-[h2]05. Beam Me Up · 5[/h2]
-Road: BMW, A 700. Highway Circuit, Edamame Circuit, Irokawa Circuit. Reward: 2020 Audi R8 V10 performance.
-[b]Car:[/b] 2014 BMW M4 Coupé: 783 340 423
+[h2]05. Tokyo Tower Takeover · 5[/h2]
+EventLab: Eclectic Domestics, any class. Reward: clothing.
 
-[h2]06. You’re doing G-R8 · 5[/h2]
-Road: Audi R8, S1 800. Coastline Sprint, Ito Sprint, Satta Sprint. Reward: 150,000 CR.
-[b]Car:[/b] 2020 Audi R8 V10 performance: 742 947 364
+[h2]06. It’s Super Hatchy! · 5[/h2]
+Street: Super Hot Hatch, B 600. Festival Chase, Shimanoyama Charge, River Descent. Reward: Acura Integra.
+[b]Car:[/b] 2013 Mercedes-Benz A 45 AMG: 947 984 645
 
-[h2]07. Streets Ahead · 5[/h2]
-Street: Honda and Acura, B 600. Minami Chase, Shuto Charge, Daikoku Chase. Reward: 2021 Lexus LC 500.
-[b]Car:[/b] 1991 Honda Beat: 168 979 056
+[h2]07. Playing Fir Real · 5[/h2]
+Road: Track Toys, S1 800. Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit. Reward: 2010 BMW M3 GTS.
+[b]Car:[/b] 2008 Dodge Viper SRT-10 ACR: 183 618 740
 
-[h2]08. Soni Time Attack · 3[/h2]
-1994 Subaru Vivio RX-R, B 600; 58.000 seconds or faster. Reward: Wheelspin.
-[b]Car:[/b] 1994 Subaru Vivio RX-R: 164 232 906
+[h2]08. Yukimi Time Attack · 3[/h2]
+Extreme Track Toys, S2 900; 01:00.000 or faster. Reward: Wheelspin.
+[b]Car:[/b] 2020 Lamborghini Essenza SCV12: 109 854 576
 
-[h2]09. Shibuya Crossing · 2[/h2]
-1994 Subaru Vivio RX-R, B 600; 130 mph (209.2 km/h). Reward: Wheelspin.
-[b]Car:[/b] 1994 Subaru Vivio RX-R: 164 232 906
+[h2]09. Yukimi Drift Attack · 3[/h2]
+Drift Cars, S1 800; 120,000 points. Reward: Wheelspin.
+[b]Car:[/b] 1995 Formula Drift #34 Toyota Supra MkIV: 118 789 997
 
-[h2]10. Ocean Highway · 2[/h2]
-1994 Subaru Vivio RX-R, B 600; 135 mph (217.3 km/h). Reward: Wheelspin.
-[b]Car:[/b] 1994 Subaru Vivio RX-R: 164 232 906
+[h2]10. Stadium Jump · 2[/h2]
+Unlimited Offroad, A 700; 260 m. Reward: Wheelspin.
+[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
 
-[h2]11. Torque of the Town · 10[/h2]
-Street: Total Muscle, A 700. Tokyo City Docks Charge, River Descent, Matsumi Climb. Reward: 2021 Hennessey Venom F5.
-[b]Car:[/b] 2024 Chevrolet Camaro ZL1: 100 986 561
+[h2]11. Lake View · 2[/h2]
+Unlimited Offroad, A 700; 85 mph (136.8 km/h). Reward: Wheelspin.
+[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
 
-[h2]12. City Break · 3[/h2]
-Earn 3 Ultimate Clean Racing Skills in Horizon Racing. Reward: Pedestrian Crossing Cuckoo horn.
+[h2]12. Farmland Curve · 2[/h2]
+Unlimited Offroad, A 700; 80 mph (128.7 km/h). Reward: Wheelspin.
+[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
 
-[h2]13. Monthly Rivals — Shimanoyama Circuit · 4 per Series[/h2]
-Shimanoyama Circuit: 2016 Honda S660 Alpha. Reward: Super Wheelspin.
+[h2]13. Sleighing It! · 10[/h2]
+Dirt: Modern Rally, B 600. Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble. Reward: 1984 Opel Manta 400.
+[b]Car:[/b] 2011 Subaru WRX STI: 513 969 894
 
-[h2]14. Monthly Rivals — Edo Circuit · 4 per Series[/h2]
-Edo Circuit: 2025 Ford Mustang GTD. Reward: Super Wheelspin.
+[h2]14. Mini Games · 3[/h2]
+Complete any Horizon Stunt Party. Reward: Traditional Fox Mask.
+
+[h2]15. Monthly Rivals — Yukimi Circuit · 4 per Series[/h2]
+Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Reward: Super Wheelspin.
 
 [b]Add this Steam guide to favourites:[/b] it is updated together with the Festival Playlist. Maps and location details are in the linked GitHub report above.

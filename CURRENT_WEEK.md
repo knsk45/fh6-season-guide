@@ -1,7 +1,7 @@
 # Текущая неделя
 
-Актуальная сводка: [Forza Horizon 6: Series 7 «City Life» — Весна](seasons/2026-11-26-series-07-spring.md).
+Актуальная сводка: [Forza Horizon 6: Series 8 «Horizon Holidays» — Лето](seasons/2026-12-03-series-08-summer.md).
 
 Интерактивная автономная версия: [reports/current-week.html](reports/current-week.html).
 
-Дедлайн: **03 декабря 2026, 21:30 Asia/Krasnoyarsk**.
+Дедлайн: **10 декабря 2026, 21:30 Asia/Krasnoyarsk**.
