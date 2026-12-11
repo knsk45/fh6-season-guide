@@ -17,7 +17,7 @@
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2026-12-11T14:21:03+07:00",
+  "lastContentUpdate": "2026-12-11T14:41:35+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
@@ -82,22 +82,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "photo-challenge",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/8686b5732cbfdceaba04861c151b8df5dbf1b8b1-885x1414.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_04_treasure",
@@ -106,9 +104,9 @@
       "title": "Takashiro Region",
       "points": "3",
       "conditionHtml": "Следуйте фото-подсказке и найдите сокровище в Takashiro Region. Награда: 100 000 CR.",
-      "howHtml": "",
+      "howHtml": "Сундук находится на холме среди чайных полей к западу от Soni Circuit, на пересечении грунтовых троп. Поднимитесь на холм и разбейте его.",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a> · <a href=\"https://traxion.gg/how-to-complete-the-series-8-week-2-takashiro-region-treasure-hunt-in-forza-horizon-6/\" target=\"_blank\" rel=\"noopener noreferrer\">Traxion · карта и расположение</a> · <a href=\"https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/\" target=\"_blank\" rel=\"noopener noreferrer\">PC Gamer · маршрут</a>",
       "visual": {
         "image": "activity_04_treasure-tile.png",
         "sourceImage": "activity_04_treasure-source.png",
@@ -119,13 +117,11 @@
       },
       "completeness": {
         "condition": "confirmed",
-        "solution": "missing",
+        "solution": "community",
         "vehicleTune": "not_applicable",
         "visual": "community"
       },
-      "missingFields": [
-        "solution"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_05_championship",
@@ -392,7 +388,7 @@
           "title": "Takashiro Region",
           "points": "3",
           "conditionHtml": "Follow the photo clue to find the treasure in Takashiro Region. Reward: 100,000 CR.",
-          "howHtml": "",
+          "howHtml": "The chest is on a hill among the tea fields west of Soni Circuit, at an intersection of dirt paths. Climb the hill and smash it.",
           "tuneHtml": "No tune required."
         },
         "activity_05_championship": {
@@ -461,20 +457,5 @@
       }
     }
   },
-  "openItems": [
-    {
-      "activityId": "activity_03_photo",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_04_treasure",
-      "field": "solution",
-      "reason": "Точное положение сундука не подтверждено доступным изображением или двумя независимыми описаниями.",
-      "nextCheck": "Проверить текущую фото-подсказку и карту сундука Takashiro Region.",
-      "status": "missing"
-    }
-  ]
+  "openItems": []
 }

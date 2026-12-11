@@ -1,8 +1,8 @@
 # Forza Horizon 6: Series 8 «Horizon Holidays» — Осень
 
-> Статус: предварительно; открытых полей: 2
+> Статус: подтверждено
 > Период: 10.12.2026 21:30 — 17.12.2026 21:30 (Asia/Krasnoyarsk)
-> Обновлено: 11.12.2026 14:21
+> Обновлено: 11.12.2026 14:41
 > В отчёте: 13 карточек; Daily объединены в одну карточку.
 
 ## 01. weekly — Nissan at the Top · 5
@@ -29,9 +29,9 @@
 ## 04. treasure — Takashiro Region · 3
 
 - **Условие:** Следуйте фото-подсказке и найдите сокровище в Takashiro Region. Награда: 100 000 CR.
-- **Как выполнить:** 
+- **Как выполнить:** Сундук находится на холме среди чайных полей к западу от Soni Circuit, на пересечении грунтовых троп. Поднимитесь на холм и разбейте его.
 - **Автомобиль и тюнинг:** Тюнинг не требуется.
-- **Источники:** <a href="https://forza.net/fh6playlists" target="_blank" rel="noopener noreferrer">Forza Playlist · Autumn</a> · <a href="https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/" target="_blank" rel="noopener noreferrer">Reddit · Autumn Information Thread</a> · <a href="https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/" target="_blank" rel="noopener noreferrer">Reddit · Autumn guide</a> · <a href="https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/" target="_blank" rel="noopener noreferrer">Reddit · Autumn breakdown</a>
+- **Источники:** <a href="https://forza.net/fh6playlists" target="_blank" rel="noopener noreferrer">Forza Playlist · Autumn</a> · <a href="https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/" target="_blank" rel="noopener noreferrer">Reddit · Autumn Information Thread</a> · <a href="https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/" target="_blank" rel="noopener noreferrer">Reddit · Autumn guide</a> · <a href="https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/" target="_blank" rel="noopener noreferrer">Reddit · Autumn breakdown</a> · <a href="https://traxion.gg/how-to-complete-the-series-8-week-2-takashiro-region-treasure-hunt-in-forza-horizon-6/" target="_blank" rel="noopener noreferrer">Traxion · карта и расположение</a> · <a href="https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/" target="_blank" rel="noopener noreferrer">PC Gamer · маршрут</a>
 
 ## 05. championship — Claus a Scene · 5
 
