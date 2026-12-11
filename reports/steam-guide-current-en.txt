@@ -3,70 +3,63 @@
 
 [i]The GitHub report link is in the guide overview above; it includes maps and screenshots.[/i]
 
-[h1]Series 8 'Horizon Holidays' — Summer[/h1]
-[b]Ends:[/b] 10.12.2026 21:30 (Krasnoyarsk) · [b]Activities:[/b] 15
+[h1]Series 8 'Horizon Holidays' — Autumn[/h1]
+[b]Ends:[/b] 17.12.2026 21:30 (Krasnoyarsk) · [b]Activities:[/b] 13
 [b]The full report is checked daily; see the link above for the exact verification time.[/b]
 [i]Tune codes come from current community material and have not been tested in-game by this guide author.[/i]
 
-[h2]01. Corrado Adventure · 5[/h2]
-In the 1995 Volkswagen Corrado VR6: own and drive it, spend 20,000 CR on upgrades, earn 5 Speed Trap stars, and drive from Shimanoyama Daytrip Sign Up to the Festival Site within 2 minutes. Reward: 150,000 CR.
-[b]Car:[/b] 1995 Volkswagen Corrado VR6: 132 285 101
+[h2]01. Nissan at the Top · 5[/h2]
+In the 2024 Nissan Z NISMO: own and drive it; change the tyre compound; take a photo while drifting; complete 2 Yukimi Drift Attack laps. Reward: 150,000 CR.
+[b]Car:[/b] 2024 Nissan Z NISMO: 131 668 475
 
 [h2]02. 7 Daily Challenges · 7 (1 per day)[/h2]
-• Dec 3: earn 3 Wreckage Skills.
-• Dec 4: purchase an Aftermarket Car.
-• Dec 5: complete a Time Attack lap.
-• Dec 6: complete a Drag Meet run.
-• Dec 7: earn at least 1 Drift Zone star.
-• Dec 8: complete a Dirt Race.
-• Dec 9: condition pending: sources conflict.
+• Dec 10: earn at least 1 Danger Sign star.
+• Dec 11: earn 3 LINK Air Skills.
+• Dec 12: park at any Car Meet.
+• Dec 13: complete 1 Drift Attack lap.
+• Dec 14: earn at least 1 Speed Trap star.
+• Dec 15: complete a Street Race.
+• Dec 16: redeem a Wheelspin or Super Wheelspin.
 Reward: 20,000 CR per challenge.
 
-[h2]03. #OpelSights · 2[/h2]
-Photograph the 1984 Opel Manta 400 at Narai-Juku. Reward: What’s Inside emote.
+[h2]03. #PlayTheSubaru · 2[/h2]
+Photograph any Subaru inside the Horizon Stadium. Reward: “HO HO HO!” Forza Link.
 
-[h2]04. Shimanoyama Region · 3[/h2]
-Follow the photo clue to find the treasure in Shimanoyama Region. Reward: 100,000 CR.
+[h2]04. Takashiro Region · 3[/h2]
+Follow the photo clue to find the treasure in Takashiro Region. Reward: 100,000 CR.
 
-[h2]05. Tokyo Tower Takeover · 5[/h2]
-EventLab: Eclectic Domestics, any class. Reward: clothing.
+[h2]05. Claus a Scene · 5[/h2]
+Street: Porsche, S1 800. Nachi Run, Hokubu Ascent, Okishinaimura Run. Reward: 1977 Holden Torana A9X.
+[b]Car:[/b] 2023 Porsche 911 GT3 RS: 142 874 615
 
-[h2]06. It’s Super Hatchy! · 5[/h2]
-Street: Super Hot Hatch, B 600. Festival Chase, Shimanoyama Charge, River Descent. Reward: Acura Integra.
-[b]Car:[/b] 2013 Mercedes-Benz A 45 AMG: 947 984 645
+[h2]06. Sports Day · 5[/h2]
+Road: Modern Sports Cars, A 700. Coastline Sprint, Yukimi Circuit, Festival Sprint. Reward: 2024 Nissan Z NISMO.
+[b]Car:[/b] 2022 Toyota GR86: 122 871 350
 
-[h2]07. Playing Fir Real · 5[/h2]
-Road: Track Toys, S1 800. Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit. Reward: 2010 BMW M3 GTS.
-[b]Car:[/b] 2008 Dodge Viper SRT-10 ACR: 183 618 740
+[h2]07. Monster Mash · 5[/h2]
+Dirt: Rally Monsters, S1 800. Airfield Trail, Bamboo Forest Scramble, Ine Scramble. Reward: 1985 Porsche #185 959 Prodrive Rally Raid.
+[b]Car:[/b] 1986 Audi #2 Audi Sport quattro S1: 898 500 909
 
-[h2]08. Yukimi Time Attack · 3[/h2]
-Extreme Track Toys, S2 900; 01:00.000 or faster. Reward: Wheelspin.
-[b]Car:[/b] 2020 Lamborghini Essenza SCV12: 109 854 576
+[h2]08. Shimanoyama Drift Attack · 3[/h2]
+Modern Sports Cars, B 600; score at least 100,000 points. Reward: Wheelspin.
+[b]Car:[/b] 2013 Subaru BRZ: 114 411 350
 
-[h2]09. Yukimi Drift Attack · 3[/h2]
-Drift Cars, S1 800; 120,000 points. Reward: Wheelspin.
-[b]Car:[/b] 1995 Formula Drift #34 Toyota Supra MkIV: 118 789 997
+[h2]09. Red Road · 2[/h2]
+Subaru, B 600; 90,000 points. Reward: Wheelspin.
+[b]Car:[/b] 2022 Subaru BRZ: 163 004 846
 
-[h2]10. Stadium Jump · 2[/h2]
-Unlimited Offroad, A 700; 260 m. Reward: Wheelspin.
-[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
+[h2]10. Bridge Underpasses · 2[/h2]
+Subaru, B 600; finish the Trailblazer with at least 35 seconds remaining. Reward: Wheelspin.
+[b]Car:[/b] 2013 Subaru BRZ: 179 134 478
 
-[h2]11. Lake View · 2[/h2]
-Unlimited Offroad, A 700; 85 mph (136.8 km/h). Reward: Wheelspin.
-[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
+[h2]11. Utility Skills · 10[/h2]
+Road: Sports Utility Heroes, A 700. Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint. Reward: 2022 Maserati MC20.
+[b]Car:[/b] 2019 Lamborghini Urus: 133 759 168
 
-[h2]12. Farmland Curve · 2[/h2]
-Unlimited Offroad, A 700; 80 mph (128.7 km/h). Reward: Wheelspin.
-[b]Car:[/b] 2016 Jeep Trailcat: 174 603 628
+[h2]12. Clean Showdown · 3[/h2]
+Complete a Touge Showdown Championship. Reward: “Happy Holidays!” Forza Link.
 
-[h2]13. Sleighing It! · 10[/h2]
-Dirt: Modern Rally, B 600. Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble. Reward: 1984 Opel Manta 400.
-[b]Car:[/b] 2011 Subaru WRX STI: 513 969 894
-
-[h2]14. Mini Games · 3[/h2]
-Complete any Horizon Stunt Party. Reward: Traditional Fox Mask.
-
-[h2]15. Monthly Rivals — Yukimi Circuit · 4 per Series[/h2]
+[h2]13. Monthly Rivals — Yukimi Circuit · 4 per series[/h2]
 Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Reward: Super Wheelspin.
 
 [b]Add this Steam guide to favourites:[/b] it is updated together with the Festival Playlist. Maps and location details are in the linked GitHub report above.

@@ -4,31 +4,31 @@
     "seriesNumber": 8,
     "seriesSlug": "08",
     "seriesName": "Horizon Holidays",
-    "season": "summer",
-    "seasonDisplay": "Лето",
-    "startAt": "2026-12-03T21:30:00+07:00",
-    "endAt": "2026-12-10T21:30:00+07:00",
-    "reportTitle": "Forza Horizon 6: Series 8 «Horizon Holidays» — Лето",
-    "archiveFile": "seasons/2026-12-03-series-08-summer.md",
-    "assetsDirectory": "reports/assets/series-08-summer",
+    "season": "autumn",
+    "seasonDisplay": "Осень",
+    "startAt": "2026-12-10T21:30:00+07:00",
+    "endAt": "2026-12-17T21:30:00+07:00",
+    "reportTitle": "Forza Horizon 6: Series 8 «Horizon Holidays» — Осень",
+    "archiveFile": "seasons/2026-12-10-series-08-autumn.md",
+    "assetsDirectory": "reports/assets/series-08-autumn",
     "fandomUrl": "https://forza.fandom.com/wiki/Category:Series_(FH6)",
     "officialPlaylistUrl": "https://forza.net/fh6playlists",
-    "expectedCardCount": 15,
+    "expectedCardCount": 13,
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2026-12-05T06:04:41+07:00",
+  "lastContentUpdate": "2026-12-11T14:13:54+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
       "number": "01",
       "kind": "weekly",
-      "title": "Corrado Adventure",
+      "title": "Nissan at the Top",
       "points": "5",
-      "conditionHtml": "На 1995 Volkswagen Corrado VR6: владейте автомобилем и проедьте на нём; потратьте 20 000 CR на улучшения; получите 5 звёзд на Speed Trap; доедьте от Shimanoyama Daytrip Sign Up до фестиваля за 2 минуты. Награда: 150 000 CR.",
-      "howHtml": "Выполняйте главы по порядку.",
-      "tuneHtml": "1995 Volkswagen Corrado VR6: 132 285 101",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "conditionHtml": "На 2024 Nissan Z NISMO: владейте автомобилем и проедьте на нём; смените состав шин; сделайте фото во время дрифта; завершите 2 круга Yukimi Drift Attack. Награда: 150 000 CR.",
+      "howHtml": "Выполняйте главы по порядку. Для фото откройте фоторежим во время скольжения; в последней главе достаточно завершить два круга.",
+      "tuneHtml": "2024 Nissan Z NISMO: 131 668 475",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -53,10 +53,10 @@
       "kind": "daily",
       "title": "7 ежедневных заданий",
       "points": "7 (1 в день)",
-      "conditionHtml": "<ol><li><strong>03.12:</strong> получите 3 Wreckage Skills.</li><li><strong>04.12:</strong> купите автомобиль на вторичном рынке.</li><li><strong>05.12:</strong> завершите круг Time Attack.</li><li><strong>06.12:</strong> завершите заезд на Drag Meet.</li><li><strong>07.12:</strong> получите хотя бы 1 звезду в Drift Zone.</li><li><strong>08.12:</strong> завершите Dirt Race.</li><li><strong>09.12:</strong> условие уточняется: источники расходятся.</li></ol>Награда: 20 000 CR за задание.",
-      "howHtml": "Каждое задание открывается в указанный день в 21:30 Asia/Krasnoyarsk и доступно 7 дней.",
+      "conditionHtml": "<ol><li><strong>10.12:</strong> получите хотя бы 1 звезду на Danger Sign.</li><li><strong>11.12:</strong> получите 3 LINK Air Skills.</li><li><strong>12.12:</strong> припаркуйтесь на любом Car Meet.</li><li><strong>13.12:</strong> завершите 1 круг Drift Attack.</li><li><strong>14.12:</strong> получите хотя бы 1 звезду на Speed Trap.</li><li><strong>15.12:</strong> завершите Street Race.</li><li><strong>16.12:</strong> используйте Wheelspin или Super Wheelspin.</li></ol>Награда: 20 000 CR за задание.",
+      "howHtml": "Каждое задание открывается в указанный день в 21:30 Asia/Krasnoyarsk и доступно 7 дней. Для LINK Air прыгайте одновременно с другими игроками.",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -66,25 +66,23 @@
         "sourceLabel": "Daily: только текст."
       },
       "completeness": {
-        "condition": "preliminary",
+        "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "not_applicable",
         "visual": "not_applicable"
       },
-      "missingFields": [
-        "condition"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_03_photo",
       "number": "03",
       "kind": "photo",
-      "title": "#OpelSights",
+      "title": "#PlayTheSubaru",
       "points": "2",
-      "conditionHtml": "Сфотографируйте 1984 Opel Manta 400 в Narai-Juku. Награда: эмоция What’s Inside.",
-      "howHtml": "Откройте фоторежим в Narai-Juku.",
+      "conditionHtml": "Сфотографируйте любой Subaru внутри Horizon Stadium. Награда: Forza Link «HO HO HO!».",
+      "howHtml": "Заезжайте внутрь стадиона на Subaru и откройте фоторежим.",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -107,12 +105,12 @@
       "id": "activity_04_treasure",
       "number": "04",
       "kind": "treasure",
-      "title": "Shimanoyama Region",
+      "title": "Takashiro Region",
       "points": "3",
-      "conditionHtml": "Следуйте фото-подсказке и найдите сокровище в Shimanoyama Region. Награда: 100 000 CR.",
+      "conditionHtml": "Следуйте фото-подсказке и найдите сокровище в Takashiro Region. Награда: 100 000 CR.",
       "howHtml": "",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -128,20 +126,20 @@
         "visual": "missing"
       },
       "missingFields": [
-        "solution",
-        "visual"
+        "visual",
+        "solution"
       ]
     },
     {
-      "id": "activity_05_eventlab",
+      "id": "activity_05_championship",
       "number": "05",
-      "kind": "eventlab",
-      "title": "Tokyo Tower Takeover",
+      "kind": "championship",
+      "title": "Claus a Scene",
       "points": "5",
-      "conditionHtml": "EventLab: Eclectic Domestics, класс без ограничений. Награда: одежда.",
-      "howHtml": "Завершите EventLab.",
-      "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "conditionHtml": "Street: Porsche, S1 800. Nachi Run, Hokubu Ascent, Okishinaimura Run. Награда: 1977 Holden Torana A9X.",
+      "howHtml": "Победите в чемпионате по сумме очков.",
+      "tuneHtml": "2023 Porsche 911 GT3 RS: 142 874 615",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -151,26 +149,25 @@
         "sourceLabel": ""
       },
       "completeness": {
-        "condition": "preliminary",
+        "condition": "confirmed",
         "solution": "confirmed",
-        "vehicleTune": "not_applicable",
+        "vehicleTune": "community",
         "visual": "missing"
       },
       "missingFields": [
-        "visual",
-        "condition"
+        "visual"
       ]
     },
     {
       "id": "activity_06_championship",
       "number": "06",
       "kind": "championship",
-      "title": "It’s Super Hatchy!",
+      "title": "Sports Day",
       "points": "5",
-      "conditionHtml": "Street: Super Hot Hatch, B 600. Festival Chase, Shimanoyama Charge, River Descent. Награда: Acura Integra.",
+      "conditionHtml": "Road: Modern Sports Cars, A 700. Coastline Sprint, Yukimi Circuit, Festival Sprint. Награда: 2024 Nissan Z NISMO.",
       "howHtml": "Победите в чемпионате по сумме очков.",
-      "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "tuneHtml": "2022 Toyota GR86: 122 871 350",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -180,26 +177,25 @@
         "sourceLabel": ""
       },
       "completeness": {
-        "condition": "preliminary",
+        "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
         "visual": "missing"
       },
       "missingFields": [
-        "visual",
-        "condition"
+        "visual"
       ]
     },
     {
       "id": "activity_07_championship",
       "number": "07",
       "kind": "championship",
-      "title": "Playing Fir Real",
+      "title": "Monster Mash",
       "points": "5",
-      "conditionHtml": "Road: Track Toys, S1 800. Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit. Награда: 2010 BMW M3 GTS.",
+      "conditionHtml": "Dirt: Rally Monsters, S1 800. Airfield Trail, Bamboo Forest Scramble, Ine Scramble. Награда: 1985 Porsche #185 959 Prodrive Rally Raid.",
       "howHtml": "Победите в чемпионате по сумме очков.",
-      "tuneHtml": "2008 Dodge Viper SRT-10 ACR: 183 618 740",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "tuneHtml": "1986 Audi #2 Audi Sport quattro S1: 898 500 909",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -219,43 +215,15 @@
       ]
     },
     {
-      "id": "activity_08_time_attack",
+      "id": "activity_08_drift_attack",
       "number": "08",
-      "kind": "time_attack",
-      "title": "Yukimi Time Attack",
-      "points": "3",
-      "conditionHtml": "Extreme Track Toys, S2 900; 01:00,000 или быстрее. Награда: Wheelspin.",
-      "howHtml": "Достигните целевого результата.",
-      "tuneHtml": "2020 Lamborghini Essenza SCV12: 109 854 576",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
-      "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
-      },
-      "completeness": {
-        "condition": "confirmed",
-        "solution": "confirmed",
-        "vehicleTune": "community",
-        "visual": "missing"
-      },
-      "missingFields": [
-        "visual"
-      ]
-    },
-    {
-      "id": "activity_09_drift_attack",
-      "number": "09",
       "kind": "drift_attack",
-      "title": "Yukimi Drift Attack",
+      "title": "Shimanoyama Drift Attack",
       "points": "3",
-      "conditionHtml": "Drift Cars, S1 800; 120 000 очков. Награда: Wheelspin.",
-      "howHtml": "Достигните целевого результата.",
-      "tuneHtml": "1995 Formula Drift #34 Toyota Supra MkIV: 118 789 997",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "conditionHtml": "Modern Sports Cars, B 600; наберите не менее 100 000 очков. Награда: Wheelspin.",
+      "howHtml": "Наберите целевые очки за круг.",
+      "tuneHtml": "2013 Subaru BRZ: 114 411 350",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -275,15 +243,43 @@
       ]
     },
     {
-      "id": "activity_10_danger_sign",
+      "id": "activity_09_drift_zone",
+      "number": "09",
+      "kind": "drift_zone",
+      "title": "Red Road",
+      "points": "2",
+      "conditionHtml": "Subaru, B 600; 90 000 очков. Награда: Wheelspin.",
+      "howHtml": "Наберите целевые очки в зоне.",
+      "tuneHtml": "2022 Subaru BRZ: 163 004 846",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
+      "visual": {
+        "image": "",
+        "sourceImage": "",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "",
+        "sourceLabel": ""
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "community",
+        "visual": "missing"
+      },
+      "missingFields": [
+        "visual"
+      ]
+    },
+    {
+      "id": "activity_10_trailblazer",
       "number": "10",
-      "kind": "danger_sign",
-      "title": "Stadium Jump",
+      "kind": "trailblazer",
+      "title": "Bridge Underpasses",
       "points": "2",
-      "conditionHtml": "Unlimited Offroad, A 700; 260 м. Награда: Wheelspin.",
-      "howHtml": "Достигните целевого результата.",
-      "tuneHtml": "2016 Jeep Trailcat: 174 603 628",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "conditionHtml": "Subaru, B 600; завершите Trailblazer с остатком не менее 35 секунд. Награда: Wheelspin.",
+      "howHtml": "Доберитесь до финиша с целевым остатком времени.",
+      "tuneHtml": "2013 Subaru BRZ: 179 134 478",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -303,71 +299,15 @@
       ]
     },
     {
-      "id": "activity_11_speed_trap",
+      "id": "activity_11_trial",
       "number": "11",
-      "kind": "speed_trap",
-      "title": "Lake View",
-      "points": "2",
-      "conditionHtml": "Unlimited Offroad, A 700; 85 mph (136,8 км/ч). Награда: Wheelspin.",
-      "howHtml": "Достигните целевого результата.",
-      "tuneHtml": "2016 Jeep Trailcat: 174 603 628",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
-      "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
-      },
-      "completeness": {
-        "condition": "confirmed",
-        "solution": "confirmed",
-        "vehicleTune": "community",
-        "visual": "missing"
-      },
-      "missingFields": [
-        "visual"
-      ]
-    },
-    {
-      "id": "activity_12_speed_zone",
-      "number": "12",
-      "kind": "speed_zone",
-      "title": "Farmland Curve",
-      "points": "2",
-      "conditionHtml": "Unlimited Offroad, A 700; 80 mph (128,7 км/ч). Награда: Wheelspin.",
-      "howHtml": "Достигните целевого результата.",
-      "tuneHtml": "2016 Jeep Trailcat: 174 603 628",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
-      "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
-      },
-      "completeness": {
-        "condition": "confirmed",
-        "solution": "confirmed",
-        "vehicleTune": "community",
-        "visual": "missing"
-      },
-      "missingFields": [
-        "visual"
-      ]
-    },
-    {
-      "id": "activity_13_trial",
-      "number": "13",
       "kind": "trial",
-      "title": "Sleighing It!",
+      "title": "Utility Skills",
       "points": "10",
-      "conditionHtml": "Dirt: Modern Rally, B 600. Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble. Награда: 1984 Opel Manta 400.",
-      "howHtml": "Помогайте команде набрать больше очков, чем ИИ.",
-      "tuneHtml": "2011 Subaru WRX STI: 513 969 894",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "conditionHtml": "Road: Sports Utility Heroes, A 700. Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint. Награда: 2022 Maserati MC20.",
+      "howHtml": "Победите командой в The Trial; помогайте напарникам набирать очки.",
+      "tuneHtml": "2019 Lamborghini Urus: 133 759 168",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -387,15 +327,15 @@
       ]
     },
     {
-      "id": "activity_14_horizon_play",
-      "number": "14",
+      "id": "activity_12_horizon_play",
+      "number": "12",
       "kind": "horizon_play",
-      "title": "Mini Games",
+      "title": "Clean Showdown",
       "points": "3",
-      "conditionHtml": "Завершите любой Horizon Stunt Party. Награда: Traditional Fox Mask.",
-      "howHtml": "Присоединитесь к Horizon Stunt Party и завершите событие.",
+      "conditionHtml": "Завершите чемпионат Touge Showdown. Награда: Forza Link «Happy Holidays!».",
+      "howHtml": "Завершите онлайн-чемпионат Touge Showdown. При проблемах подбора попробуйте колонну с другом.",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
         "image": "",
         "sourceImage": "",
@@ -415,142 +355,126 @@
       ]
     },
     {
-      "id": "activity_15_monthly_rivals",
-      "number": "15",
+      "id": "activity_13_monthly_rivals",
+      "number": "13",
       "kind": "monthly_rivals",
       "title": "Monthly Rivals — Yukimi Circuit",
       "points": "4 за серию",
       "conditionHtml": "Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Награда: Super Wheelspin.",
-      "howHtml": "Пройдите чистый круг на указанной трассе.",
+      "howHtml": "Пройдите чистый круг на указанной трассе. Результат засчитывается для всех четырёх сезонов серии.",
       "tuneHtml": "Тюнинг не требуется.",
-      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Horizon Holidays Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_13_monthly_rivals-tile.png",
+        "sourceImage": "activity_13_monthly_rivals-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "typeIconKey": "monthly-rivals",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Monthly Rivals Yukimi Circuit; текущая Autumn 10–17.12, неизменная активность декабря"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     }
   ],
   "locales": {
     "en": {
-      "reportTitle": "Forza Horizon 6: Series 8 “Horizon Holidays” — Summer",
-      "seasonDisplay": "Summer",
+      "reportTitle": "Forza Horizon 6: Series 8 “Horizon Holidays” — Autumn",
+      "seasonDisplay": "Autumn",
       "activities": {
         "activity_01_weekly": {
-          "title": "Corrado Adventure",
+          "title": "Nissan at the Top",
           "points": "5",
-          "conditionHtml": "In the 1995 Volkswagen Corrado VR6: own and drive it, spend 20,000 CR on upgrades, earn 5 Speed Trap stars, and drive from Shimanoyama Daytrip Sign Up to the Festival Site within 2 minutes. Reward: 150,000 CR.",
-          "howHtml": "Complete the chapters in order.",
-          "tuneHtml": "1995 Volkswagen Corrado VR6: 132 285 101"
+          "conditionHtml": "In the 2024 Nissan Z NISMO: own and drive it; change the tyre compound; take a photo while drifting; complete 2 Yukimi Drift Attack laps. Reward: 150,000 CR.",
+          "howHtml": "Complete the chapters in order. Open photo mode while sliding; the final chapter only requires finishing two laps.",
+          "tuneHtml": "2024 Nissan Z NISMO: 131 668 475"
         },
         "activity_02_daily": {
           "title": "7 Daily Challenges",
           "points": "7 (1 per day)",
-          "conditionHtml": "<ol><li><strong>Dec 3:</strong> earn 3 Wreckage Skills.</li><li><strong>Dec 4:</strong> purchase an Aftermarket Car.</li><li><strong>Dec 5:</strong> complete a Time Attack lap.</li><li><strong>Dec 6:</strong> complete a Drag Meet run.</li><li><strong>Dec 7:</strong> earn at least 1 Drift Zone star.</li><li><strong>Dec 8:</strong> complete a Dirt Race.</li><li><strong>Dec 9:</strong> condition pending: sources conflict.</li></ol>Reward: 20,000 CR per challenge.",
-          "howHtml": "Each challenge opens at 14:30 UTC on its listed day and remains available for 7 days.",
+          "conditionHtml": "<ol><li><strong>Dec 10:</strong> earn at least 1 Danger Sign star.</li><li><strong>Dec 11:</strong> earn 3 LINK Air Skills.</li><li><strong>Dec 12:</strong> park at any Car Meet.</li><li><strong>Dec 13:</strong> complete 1 Drift Attack lap.</li><li><strong>Dec 14:</strong> earn at least 1 Speed Trap star.</li><li><strong>Dec 15:</strong> complete a Street Race.</li><li><strong>Dec 16:</strong> redeem a Wheelspin or Super Wheelspin.</li></ol>Reward: 20,000 CR per challenge.",
+          "howHtml": "Each challenge opens at 14:30 UTC on its listed day and remains available for 7 days. For LINK Air, jump simultaneously with other players.",
           "tuneHtml": "No tune required."
         },
         "activity_03_photo": {
-          "title": "#OpelSights",
+          "title": "#PlayTheSubaru",
           "points": "2",
-          "conditionHtml": "Photograph the 1984 Opel Manta 400 at Narai-Juku. Reward: What’s Inside emote.",
-          "howHtml": "Use photo mode at Narai-Juku.",
+          "conditionHtml": "Photograph any Subaru inside the Horizon Stadium. Reward: “HO HO HO!” Forza Link.",
+          "howHtml": "Drive a Subaru inside the stadium and use photo mode.",
           "tuneHtml": "No tune required."
         },
         "activity_04_treasure": {
-          "title": "Shimanoyama Region",
+          "title": "Takashiro Region",
           "points": "3",
-          "conditionHtml": "Follow the photo clue to find the treasure in Shimanoyama Region. Reward: 100,000 CR.",
+          "conditionHtml": "Follow the photo clue to find the treasure in Takashiro Region. Reward: 100,000 CR.",
           "howHtml": "",
           "tuneHtml": "No tune required."
         },
-        "activity_05_eventlab": {
-          "title": "Tokyo Tower Takeover",
+        "activity_05_championship": {
+          "title": "Claus a Scene",
           "points": "5",
-          "conditionHtml": "EventLab: Eclectic Domestics, any class. Reward: clothing.",
-          "howHtml": "Complete the EventLab.",
-          "tuneHtml": "No tune required."
+          "conditionHtml": "Street: Porsche, S1 800. Nachi Run, Hokubu Ascent, Okishinaimura Run. Reward: 1977 Holden Torana A9X.",
+          "howHtml": "Win the championship on total points.",
+          "tuneHtml": "2023 Porsche 911 GT3 RS: 142 874 615"
         },
         "activity_06_championship": {
-          "title": "It’s Super Hatchy!",
+          "title": "Sports Day",
           "points": "5",
-          "conditionHtml": "Street: Super Hot Hatch, B 600. Festival Chase, Shimanoyama Charge, River Descent. Reward: Acura Integra.",
+          "conditionHtml": "Road: Modern Sports Cars, A 700. Coastline Sprint, Yukimi Circuit, Festival Sprint. Reward: 2024 Nissan Z NISMO.",
           "howHtml": "Win the championship on total points.",
-          "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645"
+          "tuneHtml": "2022 Toyota GR86: 122 871 350"
         },
         "activity_07_championship": {
-          "title": "Playing Fir Real",
+          "title": "Monster Mash",
           "points": "5",
-          "conditionHtml": "Road: Track Toys, S1 800. Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit. Reward: 2010 BMW M3 GTS.",
+          "conditionHtml": "Dirt: Rally Monsters, S1 800. Airfield Trail, Bamboo Forest Scramble, Ine Scramble. Reward: 1985 Porsche #185 959 Prodrive Rally Raid.",
           "howHtml": "Win the championship on total points.",
-          "tuneHtml": "2008 Dodge Viper SRT-10 ACR: 183 618 740"
+          "tuneHtml": "1986 Audi #2 Audi Sport quattro S1: 898 500 909"
         },
-        "activity_08_time_attack": {
-          "title": "Yukimi Time Attack",
+        "activity_08_drift_attack": {
+          "title": "Shimanoyama Drift Attack",
           "points": "3",
-          "conditionHtml": "Extreme Track Toys, S2 900; 01:00.000 or faster. Reward: Wheelspin.",
-          "howHtml": "Reach the target.",
-          "tuneHtml": "2020 Lamborghini Essenza SCV12: 109 854 576"
+          "conditionHtml": "Modern Sports Cars, B 600; score at least 100,000 points. Reward: Wheelspin.",
+          "howHtml": "Reach the target score in a lap.",
+          "tuneHtml": "2013 Subaru BRZ: 114 411 350"
         },
-        "activity_09_drift_attack": {
-          "title": "Yukimi Drift Attack",
-          "points": "3",
-          "conditionHtml": "Drift Cars, S1 800; 120,000 points. Reward: Wheelspin.",
-          "howHtml": "Reach the target.",
-          "tuneHtml": "1995 Formula Drift #34 Toyota Supra MkIV: 118 789 997"
-        },
-        "activity_10_danger_sign": {
-          "title": "Stadium Jump",
+        "activity_09_drift_zone": {
+          "title": "Red Road",
           "points": "2",
-          "conditionHtml": "Unlimited Offroad, A 700; 260 m. Reward: Wheelspin.",
-          "howHtml": "Reach the target.",
-          "tuneHtml": "2016 Jeep Trailcat: 174 603 628"
+          "conditionHtml": "Subaru, B 600; 90,000 points. Reward: Wheelspin.",
+          "howHtml": "Reach the target score in the zone.",
+          "tuneHtml": "2022 Subaru BRZ: 163 004 846"
         },
-        "activity_11_speed_trap": {
-          "title": "Lake View",
+        "activity_10_trailblazer": {
+          "title": "Bridge Underpasses",
           "points": "2",
-          "conditionHtml": "Unlimited Offroad, A 700; 85 mph (136.8 km/h). Reward: Wheelspin.",
-          "howHtml": "Reach the target.",
-          "tuneHtml": "2016 Jeep Trailcat: 174 603 628"
+          "conditionHtml": "Subaru, B 600; finish the Trailblazer with at least 35 seconds remaining. Reward: Wheelspin.",
+          "howHtml": "Reach the finish with the required time remaining.",
+          "tuneHtml": "2013 Subaru BRZ: 179 134 478"
         },
-        "activity_12_speed_zone": {
-          "title": "Farmland Curve",
-          "points": "2",
-          "conditionHtml": "Unlimited Offroad, A 700; 80 mph (128.7 km/h). Reward: Wheelspin.",
-          "howHtml": "Reach the target.",
-          "tuneHtml": "2016 Jeep Trailcat: 174 603 628"
-        },
-        "activity_13_trial": {
-          "title": "Sleighing It!",
+        "activity_11_trial": {
+          "title": "Utility Skills",
           "points": "10",
-          "conditionHtml": "Dirt: Modern Rally, B 600. Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble. Reward: 1984 Opel Manta 400.",
-          "howHtml": "Help your team outscore the AI.",
-          "tuneHtml": "2011 Subaru WRX STI: 513 969 894"
+          "conditionHtml": "Road: Sports Utility Heroes, A 700. Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint. Reward: 2022 Maserati MC20.",
+          "howHtml": "Win The Trial as a team; help teammates score points.",
+          "tuneHtml": "2019 Lamborghini Urus: 133 759 168"
         },
-        "activity_14_horizon_play": {
-          "title": "Mini Games",
+        "activity_12_horizon_play": {
+          "title": "Clean Showdown",
           "points": "3",
-          "conditionHtml": "Complete any Horizon Stunt Party. Reward: Traditional Fox Mask.",
-          "howHtml": "Join and complete a Horizon Stunt Party.",
+          "conditionHtml": "Complete a Touge Showdown Championship. Reward: “Happy Holidays!” Forza Link.",
+          "howHtml": "Finish the online Touge Showdown championship. If matchmaking fails, try a convoy with a friend.",
           "tuneHtml": "No tune required."
         },
-        "activity_15_monthly_rivals": {
+        "activity_13_monthly_rivals": {
           "title": "Monthly Rivals — Yukimi Circuit",
-          "points": "4 per Series",
+          "points": "4 per series",
           "conditionHtml": "Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Reward: Super Wheelspin.",
-          "howHtml": "Post a clean lap on the specified circuit.",
+          "howHtml": "Post a clean lap on the circuit. Completion counts across all four seasons of the series.",
           "tuneHtml": "No tune required."
         }
       }
@@ -560,128 +484,86 @@
     {
       "activityId": "activity_01_weekly",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
-    },
-    {
-      "activityId": "activity_02_daily",
-      "field": "condition",
-      "reason": "Источники расходятся об условии 9 декабря.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
-      "status": "conflict"
     },
     {
       "activityId": "activity_03_photo",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
+      "status": "missing"
+    },
+    {
+      "activityId": "activity_04_treasure",
+      "field": "visual",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
       "activityId": "activity_04_treasure",
       "field": "solution",
-      "reason": "Точное местоположение сундука не проверено.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точное положение сундука не подтверждено доступным изображением или двумя независимыми описаниями.",
+      "nextCheck": "Проверить текущую фото-подсказку и карту сундука Takashiro Region.",
       "status": "missing"
     },
     {
-      "activityId": "activity_04_treasure",
+      "activityId": "activity_05_championship",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_eventlab",
-      "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
       "activityId": "activity_06_championship",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
       "activityId": "activity_07_championship",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
-      "activityId": "activity_08_time_attack",
+      "activityId": "activity_08_drift_attack",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
-      "activityId": "activity_09_drift_attack",
+      "activityId": "activity_09_drift_zone",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
-      "activityId": "activity_10_danger_sign",
+      "activityId": "activity_10_trailblazer",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
-      "activityId": "activity_11_speed_trap",
+      "activityId": "activity_11_trial",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     },
     {
-      "activityId": "activity_12_speed_zone",
+      "activityId": "activity_12_horizon_play",
       "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
+      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
+      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
-    },
-    {
-      "activityId": "activity_13_trial",
-      "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_14_horizon_play",
-      "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_15_monthly_rivals",
-      "field": "visual",
-      "reason": "Полная игровая плитка текущей недели недоступна для проверки и загрузки.",
-      "nextCheck": "Повторить проверку актуальных источников или полного игрового скриншота.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_eventlab",
-      "field": "condition",
-      "reason": "Forza Playlist называет New Doll Outfit, Reddit — Winter Dress.",
-      "nextCheck": "Проверить игровую плитку награды.",
-      "status": "conflict"
-    },
-    {
-      "activityId": "activity_06_championship",
-      "field": "condition",
-      "reason": "Forza Playlist и два гайда указывают 2001 Integra Type R, breakdown — 2023 Integra A-Spec.",
-      "nextCheck": "Проверить игровую плитку награды.",
-      "status": "conflict"
     }
   ]
 }
