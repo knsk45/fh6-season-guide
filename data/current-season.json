@@ -17,7 +17,7 @@
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2026-12-11T14:13:54+07:00",
+  "lastContentUpdate": "2026-12-11T14:21:03+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
@@ -30,22 +30,20 @@
       "tuneHtml": "2024 Nissan Z NISMO: 131 668 475",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/47c400ea868f9b68a12701adbfd5e1e00648d108-885x1418.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_02_daily",
@@ -112,21 +110,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "image": "activity_04_treasure-tile.png",
+        "sourceImage": "activity_04_treasure-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "treasure-hunt",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/046ab049cbef42d8c83d3ee4b06d75b9ab22ef89-885x1413.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "missing",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
       "missingFields": [
-        "visual",
         "solution"
       ]
     },
@@ -141,22 +138,20 @@
       "tuneHtml": "2023 Porsche 911 GT3 RS: 142 874 615",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_05_championship-tile.png",
+        "sourceImage": "activity_05_championship-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "typeIconKey": "championship-street",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/0c85b4d91ecb22705dc0c8e39fd8bacdef065294-885x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_06_championship",
@@ -169,22 +164,20 @@
       "tuneHtml": "2022 Toyota GR86: 122 871 350",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/8985c164ed57de659c8369165b5b0e71b7fb1608-882x697.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_07_championship",
@@ -197,22 +190,20 @@
       "tuneHtml": "1986 Audi #2 Audi Sport quattro S1: 898 500 909",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_07_championship-tile.png",
+        "sourceImage": "activity_07_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/2f7f46b8a91f0d974320dfcfb264e18a9f074b9a-886x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_08_drift_attack",
@@ -225,22 +216,20 @@
       "tuneHtml": "2013 Subaru BRZ: 114 411 350",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_08_drift_attack-tile.png",
+        "sourceImage": "activity_08_drift_attack-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/5c7c9e43bedb576850bb4b9a537b8219c706efab-884x697.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_09_drift_zone",
@@ -253,22 +242,20 @@
       "tuneHtml": "2022 Subaru BRZ: 163 004 846",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_09_drift_zone-tile.png",
+        "sourceImage": "activity_09_drift_zone-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "typeIconKey": "drift-zone",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/d43503983c49f865357cdc9d16efe814f55d8557-882x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_10_trailblazer",
@@ -281,22 +268,20 @@
       "tuneHtml": "2013 Subaru BRZ: 179 134 478",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_10_trailblazer-tile.png",
+        "sourceImage": "activity_10_trailblazer-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/39eeb46d7d74879c949ab9ed8173e605f2006a72-881x697.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_11_trial",
@@ -309,22 +294,20 @@
       "tuneHtml": "2019 Lamborghini Urus: 133 759 168",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "image": "activity_11_trial-tile.png",
+        "sourceImage": "activity_11_trial-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "trial",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/30316412bbac14b718fb9d2aafa6605b7500c255-885x1416.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_12_horizon_play",
@@ -337,22 +320,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Autumn</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Autumn breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_12_horizon_play-tile.png",
+        "sourceImage": "activity_12_horizon_play-source.png",
         "orientation": "horizontal",
         "typeIconKey": "horizon-play",
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c791e97548324378b015b7e9561a5f49e83ef980-885x701.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Autumn 10–17.12"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "confirmed",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_13_monthly_rivals",
@@ -482,21 +463,7 @@
   },
   "openItems": [
     {
-      "activityId": "activity_01_weekly",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
       "activityId": "activity_03_photo",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_04_treasure",
       "field": "visual",
       "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
       "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
@@ -507,62 +474,6 @@
       "field": "solution",
       "reason": "Точное положение сундука не подтверждено доступным изображением или двумя независимыми описаниями.",
       "nextCheck": "Проверить текущую фото-подсказку и карту сундука Takashiro Region.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_championship",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_06_championship",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_07_championship",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_08_drift_attack",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_09_drift_zone",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_10_trailblazer",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_11_trial",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_12_horizon_play",
-      "field": "visual",
-      "reason": "Точная полная плитка осени 10–17.12 не найдена в доступных локальных оригиналах; летние кандидаты отклонены.",
-      "nextCheck": "Нужен оригинальный неизменённый скриншот полной игровой плитки этой активности осени 10–17.12.",
       "status": "missing"
     }
   ]
