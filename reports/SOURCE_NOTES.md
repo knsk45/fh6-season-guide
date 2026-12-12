@@ -7340,3 +7340,43 @@ The downloaded Autumn candidate network-tile-candidates/3c72c2eecd75b59ef3c65434
 - activity_11_trial: 2a5bb34e879570968f12213047206003fe3c1fc07aa7813a303d8d1ae86871ae — Визуально совпадает с Utility Skills; полный кадр, оригинал и подготовленная плитка совпадают побайтно. Источник: https://cdn.sanity.io/images/jr6fd40q/production/30316412bbac14b718fb9d2aafa6605b7500c255-885x1416.png; раздел https://forza.labsgg.com/series/details.
 - activity_12_horizon_play: d836547fa182a16409b7629c569225dc751b48da0b02a66c515cf9ec75d1f463 — Визуально совпадает с Clean Showdown; полный кадр, оригинал и подготовленная плитка совпадают побайтно. Источник: https://cdn.sanity.io/images/jr6fd40q/production/c791e97548324378b015b7e9561a5f49e83ef980-885x701.png; раздел https://forza.labsgg.com/series/details.
 - activity_13_monthly_rivals: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b — Визуально совпадает с Monthly Rivals — Yukimi Circuit; полный кадр, оригинал и подготовленная плитка совпадают побайтно. Источник: https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png; раздел https://forza.labsgg.com/series/details.
+
+
+## 2026-12-12T06:02:08+07:00 — текущая проверка источников
+
+- `fandom_series_category` [unavailable]: Fandom заблокирован robots.txt; поиск не подтвердил страницу FH6. https://forza.fandom.com/wiki/Category:Series_(FH6)
+- `fandom_current` [unavailable]: Главная недоступна; поиск не подтвердил актуальную страницу Fandom FH6. https://forza.fandom.com/
+- `forza_playlist` [checked]: Официальная страница указывает 10–17 декабря; таблица S08 Autumn содержит Nissan at the Top и семь Daily; заголовок ошибочно пишет August. https://forza.net/fh6playlists
+- `forza_news` [checked]: Новости: Horizon Holidays начинается 3 декабря 14:30 UTC, опубликованы сведения Series 8. https://forza.net/news/forza-horizon-6-series-8
+- `forza_support_release_notes` [checked]: Раздел недоступен; открыт официальный патч 30 ноября Series 8 и 9, включая Autumn Raptor. https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026
+- `forza_support_known_issues` [checked]: Открыт официальный список известных проблем FH6. https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues
+- `forza_forums_official` [no_current_item]: Тег перенаправляет на сообщение о закрытии форума, текущего объявления нет. https://forums.forza.net/tag/official-info/1731
+- `reddit_forzahorizon` [checked]: Autumn breakdown и награды текущей недели. https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/
+- `reddit_forzahorizon6` [checked]: Autumn 10–17 декабря, следующая смена 17 декабря 14:30 UTC, решения и тюнинги. https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/
+- `reddit_forza` [checked]: Information Thread перечисляет все семь Daily: Danger Sign, LINK Air, Car Meet, Drift Attack, Speed Trap, Street Race, Wheelspin. https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/
+- `reddit_forzatune` [no_current_item]: Лента открыта, поиск Series 8 Autumn не выявил отдельный текущий пост. https://www.reddit.com/r/ForzaTune/
+- `forza_horizon_hub` [checked]: Открыта главная с Playlist, картой и каталогом автомобилей. https://forzahorizonhub.com/
+- `forza_labs_collector` [checked]: Открыт список коллекции автомобилей; недельные условия не подтверждает. https://forza.labsgg.com/collector-tool
+- `forza_labs_map` [checked]: Открыта интерактивная карта; недельное расположение сундука проверяется отдельным источником. https://forza.labsgg.com/interactive-map
+- `escorenews_fh6` [unavailable]: Каталог недоступен; поиск не подтвердил свежий материал Autumn. https://escorenews.com/en/games/forza-horizon-6
+- `dungg_playlist` [unavailable]: Плейлист недоступен; поиск не подтвердил текущий выпуск DungG. https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF
+
+Локальное время внутри канонического интервала 10 декабря 21:30 — 17 декабря 21:30 +07; официальная таблица подтверждает Autumn. Winter опубликован заранее и не активирован.
+
+### Визуальный аудит 2026-12-12T06:02:40+07:00
+
+Проверены локальные кадры и оригиналы в контактном листе; названия, ограничения и награды сопоставлены с официальными строками и текущим разделом Autumn ForzaLabs. Для Sports Day Information Thread ошибочно указывает B, но официальная Playlist и изображение игровой плитки показывают A; сохранён A. Monthly Rivals Yukimi Circuit остаётся активным, исходные и подготовленные байты сохранены.
+
+- activity_01_weekly: Nissan at the Top: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 036a7951f8a7909e13c863469b044b5c85ca413a220b17ff81e35fda70bf9b3a; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/47c400ea868f9b68a12701adbfd5e1e00648d108-885x1418.png
+- activity_02_daily: Текстовый Daily, семь условий подтверждены официальной Playlist и Information Thread; публичного изображения нет.
+- activity_03_photo: #PlayTheSubaru: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 3c72c2eecd75b59ef3c65434a9ca5338b094bcb90e66120aa94cffa66032256b; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/8686b5732cbfdceaba04861c151b8df5dbf1b8b1-885x1414.png
+- activity_04_treasure: Takashiro Region: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 b74150db2b1ee801d90772708becc06a519203a42bb79bc00d0d2b185a2f562b; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/046ab049cbef42d8c83d3ee4b06d75b9ab22ef89-885x1413.png
+- activity_05_championship: Claus a Scene: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 63f075dd41f32ece32408970c42cfd4f0a9f0ed9bf19d8fe1b7a613ba3e65961; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/0c85b4d91ecb22705dc0c8e39fd8bacdef065294-885x698.png
+- activity_06_championship: Sports Day: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 53e73813a33f222c09cf773aa8c90b193d523687995a5316d766cb87d2fecc08; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/8985c164ed57de659c8369165b5b0e71b7fb1608-882x697.png
+- activity_07_championship: Monster Mash: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 f52762dabfaed924a6284a3a9287a27c304bf7bccf048880064c3507a4aeaf63; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/2f7f46b8a91f0d974320dfcfb264e18a9f074b9a-886x698.png
+- activity_08_drift_attack: Shimanoyama Drift Attack: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 486ad8965c8130eb0069e29759e5fc0691891b8ffd824666d38f4382a0ab277b; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/5c7c9e43bedb576850bb4b9a537b8219c706efab-884x697.png
+- activity_09_drift_zone: Red Road: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 d0fb25765dcb77c17f2589042cb8593a3b3aee31630491db498c31b3569eeadc; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/d43503983c49f865357cdc9d16efe814f55d8557-882x698.png
+- activity_10_trailblazer: Bridge Underpasses: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 09ec65d8ca2355c84fabe2dbf0dfb3e0205eada6112b66389d17478958f225e8; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/39eeb46d7d74879c949ab9ed8173e605f2006a72-881x697.png
+- activity_11_trial: Utility Skills: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 2a5bb34e879570968f12213047206003fe3c1fc07aa7813a303d8d1ae86871ae; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/30316412bbac14b718fb9d2aafa6605b7500c255-885x1416.png
+- activity_12_horizon_play: Clean Showdown: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 d836547fa182a16409b7629c569225dc751b48da0b02a66c515cf9ec75d1f463; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/c791e97548324378b015b7e9561a5f49e83ef980-885x701.png
+- activity_13_monthly_rivals: Monthly Rivals — Yukimi Circuit: полный кадр визуально проверен; оригинал и плитка совпадают побайтно, SHA256 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b; текущий Autumn ForzaLabs: https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png
