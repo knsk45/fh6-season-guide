@@ -7546,3 +7546,29 @@ ForzaLabs показывает Autumn с 10 декабря и сопостави
 - activity_13_monthly_rivals: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b — Monthly Rivals — Yukimi Circuit: полная плитка просмотрена, sourceImage совпадает побайтно; текущий Autumn ForzaLabs https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png
 
 Очередь audit_visual_evidence.ps1: VISUAL_QUEUE_STATUS=READY. Поля сезона и lastContentUpdate не менялись.
+
+## Редакторское исследование 18 декабря 2026, Asia/Krasnoyarsk
+
+В 06:00 +07 прежний Autumn уже завершился 17 декабря в 21:30. Официальный Playlist прямо называет Horizon Holidays Winter 17–24 декабря и перечисляет зимние события; официальная новость подтверждает зимнюю награду 2025 Toyota 4Runner TRD Pro. Переход не основан только на дате. https://forza.net/fh6playlists https://forza.net/news/forza-horizon-6-series-8
+
+- fandom_series_category и fandom_current: прямые страницы Fandom недоступны веб-инструменту (robots); поиском найден независимый https://forzahorizonwiki.com/wiki/forza-horizon-6/series-8/ с Winter 17–24 декабря, это не доказательство доступности Fandom.
+- forza_playlist: получен официальный список Winter, семь Daily и ограничения, включая B Super Hot Hatch и C Classic Muscle. https://forza.net/fh6playlists
+- forza_news: текущая новость Series 8 подтверждает Winter и 15 Holiday Trees. https://forza.net/news/forza-horizon-6-series-8
+- forza_support_release_notes: индекс недоступен инструменту; ранее опубликованные примечания 30 ноября называют зимнюю награду. https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026
+- forza_support_known_issues: открыта страница ошибок FH6; сезонные условия ею не подтверждаются. https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues
+- forza_forums_official: тег перенаправляет на информацию о закрытии форума, актуального поста не найдено. https://forza.net/forums
+- reddit_forzahorizon: актуальная Winter breakdown содержит семь Daily и описание событий. https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/
+- reddit_forzahorizon6: зимний гайд датирован 17–24 декабря и содержит задания и тюнинги. https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/
+- reddit_forza: лента и поиск проверены, отдельный Winter Information Thread Series 8 не найден; найденный Autumn thread устарел. https://www.reddit.com/r/forza/
+- reddit_forzatune: лента и поиск проверены; отдельный пост Winter Series 8 не найден. https://www.reddit.com/r/ForzaTune/
+- forza_horizon_hub: открыт справочник автомобилей и карта. https://forzahorizonhub.com/
+- forza_labs_collector: открыт каталог коллекции автомобилей; не подтверждает условия недели. https://forza.labsgg.com/collector-tool
+- forza_labs_map: открыта карта; не подтверждает условия недели. https://forza.labsgg.com/interactive-map
+- escorenews_fh6: каталог недоступен инструменту; поиск обнаружил старые материалы, не подтвердил зимний выпуск Series 8. https://escorenews.com/en/games/forza-horizon-6
+- dungg_playlist: заданный YouTube-плейлист недоступен инструменту, текущий выпуск не подтверждён. https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF
+
+### Финальная проверка визуалов Winter, 18 декабря
+
+ForzaLabs показывает Winter от 17 декабря и отдельно именует Rallying Challenge, #CastleInTheSnow, Holiday Spirit, FCG Creative Clash Boardwalk, Up to Snow Good, Not So Silent Nights, Yukimi и Soni Time Attack, Seaside Heights, Main Street, Matsumi Curve и Mistle-toe to toe Racing: https://forza.labsgg.com/series/details. Ссылки на их изображения получены, но CDN недоступен веб-инструменту, а локальный сетевой доступ не разрешает DNS; сами байты и полные границы этих зимних плиток проверить и сохранить не удалось. Поэтому все 12 недельных визуалов в финальном состоянии честно отсутствуют, отмечены в missingFields/openItems и требуют полных неотредактированных скриншотов. Никакая старая или общая картинка не подставлена. Daily — текстовый список без публичной плитки; все семь заданий подтверждены официальным Playlist и свежим зимним Reddit breakdown. Monthly Rivals — та же декабрьская активность Yukimi Circuit на 1971 Datsun #46 V-Sport 1600 WTAC, подтверждённая свежим зимним breakdown; локальная плитка просмотрена, полный кадр показывает Yukimi Circuit и чистый круг. Исходник и готовый файл скопированы побайтно: все четыре SHA-256 исходных и новых файлов 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b. Игровое тестирование не проводилось.
+
+Сохранённый history/2026-12-10-series-08-autumn.json имеет SHA-256 d8d49d488197ba852392d3ae08bf731141b9e0db5a71ab324c681f1094474995 и точно совпадает с supervisor-base-state.json. lastContentUpdate не менялся. Rollover content-only: STRUCTURE_OK cards=14 open_items=12; операционную проверку и публикацию выполняет supervisor.
