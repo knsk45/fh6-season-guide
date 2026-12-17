@@ -17,7 +17,7 @@
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2026-12-18T06:04:43+07:00",
+  "lastContentUpdate": "2026-12-18T06:56:38+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
@@ -30,22 +30,20 @@
       "tuneHtml": "2011 Subaru WRX STI: 513 969 894",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/059493db2f46da8801501412077cfbf6ada217a5-887x1418.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_02_daily",
@@ -84,22 +82,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "photo-challenge",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f0068ea0db38ec4288c372669b7ff22ff4dc55c8-885x1417.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_04_collectibles",
@@ -112,22 +108,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_04_collectibles-tile.png",
+        "sourceImage": "activity_04_collectibles-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/d42a79cad30be5fd8266559be844eaff22ddbe6a-885x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_05_eventlab",
@@ -140,22 +134,20 @@
       "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_05_eventlab-tile.png",
+        "sourceImage": "activity_05_eventlab-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/de90f51a85090fbe2299dc236f8917fc6f1a326a-886x1415.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_06_championship",
@@ -168,22 +160,20 @@
       "tuneHtml": "2018 Mercedes-Benz X-Class: 593 686 722",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "typeIconKey": "championship-cross-country",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c58bbb3bb23e5e7339de99892de4ee767eaa83ab-883x701.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_07_championship",
@@ -196,22 +186,20 @@
       "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_07_championship-tile.png",
+        "sourceImage": "activity_07_championship-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "typeIconKey": "championship-street",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/bfb0804c4c85002a799f5db84d5aa2a0683bc3b9-883x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_08_time_attack",
@@ -224,22 +212,20 @@
       "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_08_time_attack-tile.png",
+        "sourceImage": "activity_08_time_attack-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "typeIconKey": "time-attack",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/50b67437bbadbb0ed7bc6553dc7375ad2a3ee62e-882x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_09_time_attack",
@@ -252,22 +238,20 @@
       "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_09_time_attack-tile.png",
+        "sourceImage": "activity_09_time_attack-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "typeIconKey": "time-attack",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/a4f2b07bd61138beb65f827c8d7f35d63068bebd-885x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_10_danger_sign",
@@ -280,22 +264,20 @@
       "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_10_danger_sign-tile.png",
+        "sourceImage": "activity_10_danger_sign-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/4f8d9fe731400f92cb4635f3b0b0d6b07402e9fe-884x701.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_11_speed_trap",
@@ -308,22 +290,20 @@
       "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_11_speed_trap-tile.png",
+        "sourceImage": "activity_11_speed_trap-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "typeIconKey": "speed-trap",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/3bbc7f1daaf17ca25b84dd8fb9f019d5ae89dce2-886x694.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_12_speed_zone",
@@ -336,22 +316,20 @@
       "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_12_speed_zone-tile.png",
+        "sourceImage": "activity_12_speed_zone-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/e778cedad949e6f350a488aa53fafd29b5bfa128-884x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_13_trial",
@@ -364,22 +342,20 @@
       "tuneHtml": "2004 Mitsubishi Lancer Evolution VIII MR: 143 691 660",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": "Точная зимняя плитка не получена."
+        "image": "activity_13_trial-tile.png",
+        "sourceImage": "activity_13_trial-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "trial",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/dfc72f1ac210ba1ccc1b4303abb1781b375329ef-882x1416.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_14_monthly_rivals",
@@ -514,90 +490,5 @@
       }
     }
   },
-  "openItems": [
-    {
-      "activityId": "activity_01_weekly",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_03_photo",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_04_collectibles",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_eventlab",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_06_championship",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_07_championship",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_08_time_attack",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_09_time_attack",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_10_danger_sign",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_11_speed_trap",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_12_speed_zone",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_13_trial",
-      "field": "visual",
-      "reason": "Точная зимняя плитка не получена; необходим оригинальный полный скриншот.",
-      "nextCheck": "Повторно проверить ForzaLabs или получить исходный скриншот игровой плитки.",
-      "status": "missing"
-    }
-  ]
+  "openItems": []
 }
