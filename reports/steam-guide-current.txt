@@ -3,69 +3,69 @@
 
 [i]Ссылка на сводку GitHub размещена в описании руководства выше; там есть карты и скриншоты.[/i]
 
-[h1]Series 8 'Horizon Holidays' — Зима[/h1]
-[b]До:[/b] 24.12.2026 21:30 (Красноярск) · [b]Активностей:[/b] 14
+[h1]Series 8 'Horizon Holidays' — Весна[/h1]
+[b]До:[/b] 31.12.2026 21:30 (Красноярск) · [b]Активностей:[/b] 14
 [b]Основная сводка проверяется ежедневно; точное время последней проверки указано в полной версии.[/b]
 [i]Коды тюнингов собраны по свежим материалам сообщества и не проверены автором руководства в игре.[/i]
 
-[h2]01. Rallying Challenge · 5[/h2]
-На 2011 Subaru WRX STI: владейте автомобилем и проедьте на нём; получите 3 Ultimate Wreckage Skills; выиграйте Dirt Race; наберите 4 звезды на Danger Signs. Награда: 150 000 CR.
-[b]Авто:[/b] 2011 Subaru WRX STI: 513 969 894
+[h2]01. Winning Carrera · 5[/h2]
+На 2019 Porsche 911 Carrera S: владейте автомобилем и проедьте на нём; удерживайте 193 км/ч 10 секунд; выиграйте Road Race; завершите круг Yukimi Time Attack. Награда: 150 000 CR.
+[b]Авто:[/b] 2019 Porsche 911 Carrera S: 181 186 597
 
 [h2]02. 7 ежедневных заданий · 7 (1 в день)[/h2]
-• 17.12: завершите Road Race.
-• 18.12: получите 3 Clean Racing Skills.
-• 19.12: получите 3 Drift или E-Drift Skills.
-• 20.12: получите 3 Speed Skills.
-• 21.12: обгоните призрак соперника в Rivals.
-• 22.12: завершите 1 круг Drift Attack.
-• 23.12: получите хотя бы 1 звезду в Drift Zone.
+• 24.12: отправьте Gift Drop другому игроку.
+• 25.12: завершите третий раунд Horizon Stunt Party.
+• 26.12: завершите Cross Country Race.
+• 27.12: получите 3 Kangaroo Skills.
+• 28.12: получите хотя бы 1 звезду Trailblazer.
+• 29.12: получите хотя бы 1 звезду Speed Zone.
+• 30.12: потратьте 20 000 CR на улучшения.
 Награда: 20 000 CR за задание.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]03. #CastleInTheSnow · 2[/h2]
-Сфотографируйте любой Porsche у Hirosaki Castle. Награда: сигнал «Merry Christmas».
+[h2]03. #NissanHoliday · 2[/h2]
+Сфотографируйте любой Nissan на Sotoyama Ski Resort. Награда: Forza Link «Merry Christmas!».
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]04. Holiday Spirit · 3[/h2]
-Разбейте 15 праздничных ёлок на Horizon Stadium. Награда: 1992 Honda NSX-R и значок Holiday Spirit.
+[h2]04. Sotoyama Region · 3[/h2]
+Найдите сокровище по фотоподсказке в регионе Sotoyama. Награда: 100 000 CR.
 [b]Авто:[/b] Тюнинг не требуется.
 
-[h2]05. FCG Creative Clash Boardwalk · 5[/h2]
-Dirt Race, любой автомобиль B 600. Награда: Forza Link «If in doubt, flat out».
-[b]Авто:[/b] 1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283
-
-[h2]06. Up to Snow Good · 5[/h2]
-Cross Country: Total AWD, B 600. Wind Farm, Soni Highlands, Oka. Награда: 2017 Ford GT.
+[h2]05. Yule Ready for This! · 5[/h2]
+Cross Country: Pickups & 4x4s, B 600. Snow Forest, Tateyama Alpine, Takashiro. Награда: 2013 Lamborghini Veneno.
 [b]Авто:[/b] 2018 Mercedes-Benz X-Class: 593 686 722
 
-[h2]07. Not So Silent Nights · 5[/h2]
-Street: Retro Super Saloons, B 600. Matsumi Climb, Minami Chase, Rainbow Bridge Descent. Награда: 1968 Alfa Romeo 33 Stradale.
-[b]Авто:[/b] 1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283
+[h2]06. Make it Rein · 5[/h2]
+Street: BMW, A 700. Norikura Descent, Hokubu Ascent, Okishinaimura Run. Награда: 2019 Porsche 911 Carrera S.
+[b]Авто:[/b] 2021 BMW M4 Competition Coupé: 699 494 028
 
-[h2]08. Yukimi Time Attack · 3[/h2]
-Super Hot Hatch, B 600: 01:10.000 или быстрее. Награда: Wheelspin.
-[b]Авто:[/b] 2013 Mercedes-Benz A 45 AMG: 947 984 645
+[h2]07. Yukimi Drift Attack · 3[/h2]
+Mazda, S1 800: 140 000 очков. Награда: Wheelspin.
+[b]Авто:[/b] 2022 Mazda MX-5 Miata RF: 158 000 499
 
-[h2]09. Soni Time Attack · 3[/h2]
-Super Hot Hatch, B 600: 01:05.000 или быстрее. Награда: Wheelspin.
-[b]Авто:[/b] 2013 Mercedes-Benz A 45 AMG: 947 984 645
+[h2]08. Alpine Heights · 2[/h2]
+Danger Sign: Япония, B 600; 200 м. Награда: Wheelspin.
+[b]Авто:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
 
-[h2]10. Seaside Heights · 2[/h2]
-Danger Sign: Classic Muscle, C 500; 120 м. Награда: Wheelspin.
-[b]Авто:[/b] 1979 Chevrolet Camaro Z28: 156 063 169
+[h2]09. Nukabira Turn · 2[/h2]
+Drift Zone: Япония, B 600; 55 000 очков. Награда: Wheelspin.
+[b]Авто:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
 
-[h2]11. Main Street · 2[/h2]
-Speed Trap: Classic Muscle, C 500; 169 км/ч. Награда: Wheelspin.
-[b]Авто:[/b] 1979 Chevrolet Camaro Z28: 156 063 169
+[h2]10. Nachi Falls · 2[/h2]
+Trailblazer: Япония, B 600; 38 секунд. Награда: Wheelspin.
+[b]Авто:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
 
-[h2]12. Matsumi Curve · 2[/h2]
-Speed Zone: Classic Muscle, C 500; 120,7 км/ч. Награда: Wheelspin.
-[b]Авто:[/b] 1979 Chevrolet Camaro Z28: 156 063 169
+[h2]11. Tokyo City Food Delivery · 3[/h2]
+Завершите полную смену Tokyo City Food Delivery. Награда: Shark Outfit.
+[b]Авто:[/b] Тюнинг не требуется.
 
-[h2]13. Mistle-toe to toe Racing · 10[/h2]
-The Trial: Mitsubishi, B 600. Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit. Награда: 2019 Zenvo TSR-S.
-[b]Авто:[/b] 2004 Mitsubishi Lancer Evolution VIII MR: 143 691 660
+[h2]12. Toying Around · 10[/h2]
+The Trial: Toyota, B 600. Yukimi Circuit, Highway Circuit, Electric Town Circuit. Награда: 1964 Jaguar Lightweight E-Type.
+[b]Авто:[/b] 1995 Toyota MR2 GT: 102 039 511
+
+[h2]13. Horizon Stunt Party · 3[/h2]
+Завершите любую Horizon Stunt Party. Награда: сигнал Pinball Machine.
+[b]Авто:[/b] Тюнинг не требуется.
 
 [h2]14. Monthly Rivals — Yukimi Circuit · 4 за серию[/h2]
 Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Награда: Super Wheelspin.

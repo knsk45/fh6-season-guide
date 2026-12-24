@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "season": {
+    "seriesNumber": 8,
+    "seriesSlug": "08",
+    "seriesName": "Horizon Holidays",
+    "season": "winter",
+    "seasonDisplay": "Зима",
+    "startAt": "2026-12-17T21:30:00+07:00",
+    "endAt": "2026-12-24T21:30:00+07:00",
+    "reportTitle": "Forza Horizon 6: Series 8 «Horizon Holidays» — Зима",
+    "archiveFile": "seasons/2026-12-17-series-08-winter.md",
+    "assetsDirectory": "reports/assets/series-08-winter",
+    "fandomUrl": "https://forza.fandom.com/wiki/Category:Series_(FH6)",
+    "officialPlaylistUrl": "https://forza.net/fh6playlists",
+    "expectedCardCount": 14,
+    "expectedDailyItems": 7,
+    "maxPublicHtmlBytes": 200000
+  },
+  "lastContentUpdate": "2026-12-24T06:02:58+07:00",
+  "activities": [
+    {
+      "id": "activity_01_weekly",
+      "number": "01",
+      "kind": "weekly",
+      "title": "Rallying Challenge",
+      "points": "5",
+      "conditionHtml": "На 2011 Subaru WRX STI: владейте автомобилем и проедьте на нём; получите 3 Ultimate Wreckage Skills; выиграйте Dirt Race; наберите 4 звезды на Danger Signs. Награда: 150 000 CR.",
+      "howHtml": "Выполняйте главы по порядку; звёзды суммируются между прыжками.",
+      "tuneHtml": "2011 Subaru WRX STI: 513 969 894",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/059493db2f46da8801501412077cfbf6ada217a5-887x1418.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_02_daily",
+      "number": "02",
+      "kind": "daily",
+      "title": "7 ежедневных заданий",
+      "points": "7 (1 в день)",
+      "conditionHtml": "<ol><li><strong>17.12:</strong> завершите Road Race.</li><li><strong>18.12:</strong> получите 3 Clean Racing Skills.</li><li><strong>19.12:</strong> получите 3 Drift или E-Drift Skills.</li><li><strong>20.12:</strong> получите 3 Speed Skills.</li><li><strong>21.12:</strong> обгоните призрак соперника в Rivals.</li><li><strong>22.12:</strong> завершите 1 круг Drift Attack.</li><li><strong>23.12:</strong> получите хотя бы 1 звезду в Drift Zone.</li></ol>Награда: 20 000 CR за задание.",
+      "howHtml": "Каждое задание открывается в указанный день в 21:30 Asia/Krasnoyarsk и доступно 7 дней.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "",
+        "sourceImage": "",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "",
+        "sourceLabel": "Daily: только текст."
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "not_applicable",
+        "visual": "not_applicable"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_03_photo",
+      "number": "03",
+      "kind": "photo",
+      "title": "#CastleInTheSnow",
+      "points": "2",
+      "conditionHtml": "Сфотографируйте любой Porsche у Hirosaki Castle. Награда: сигнал «Merry Christmas».",
+      "howHtml": "Откройте фоторежим у замка на Porsche.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "photo-challenge",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f0068ea0db38ec4288c372669b7ff22ff4dc55c8-885x1417.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_04_collectibles",
+      "number": "04",
+      "kind": "collectibles",
+      "title": "Holiday Spirit",
+      "points": "3",
+      "conditionHtml": "Разбейте 15 праздничных ёлок на Horizon Stadium. Награда: 1992 Honda NSX-R и значок Holiday Spirit.",
+      "howHtml": "Ищите ёлки внутри стадиона.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_04_collectibles-tile.png",
+        "sourceImage": "activity_04_collectibles-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/d42a79cad30be5fd8266559be844eaff22ddbe6a-885x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_05_eventlab",
+      "number": "05",
+      "kind": "eventlab",
+      "title": "FCG Creative Clash Boardwalk",
+      "points": "5",
+      "conditionHtml": "Dirt Race, любой автомобиль B 600. Награда: Forza Link «If in doubt, flat out».",
+      "howHtml": "Завершите EventLab.",
+      "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_05_eventlab-tile.png",
+        "sourceImage": "activity_05_eventlab-source.png",
+        "orientation": "vertical",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/de90f51a85090fbe2299dc236f8917fc6f1a326a-886x1415.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_06_championship",
+      "number": "06",
+      "kind": "championship",
+      "title": "Up to Snow Good",
+      "points": "5",
+      "conditionHtml": "Cross Country: Total AWD, B 600. Wind Farm, Soni Highlands, Oka. Награда: 2017 Ford GT.",
+      "howHtml": "Выиграйте чемпионат по сумме очков.",
+      "tuneHtml": "2018 Mercedes-Benz X-Class: 593 686 722",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "championship-cross-country",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c58bbb3bb23e5e7339de99892de4ee767eaa83ab-883x701.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_07_championship",
+      "number": "07",
+      "kind": "championship",
+      "title": "Not So Silent Nights",
+      "points": "5",
+      "conditionHtml": "Street: Retro Super Saloons, B 600. Matsumi Climb, Minami Chase, Rainbow Bridge Descent. Награда: 1968 Alfa Romeo 33 Stradale.",
+      "howHtml": "Выиграйте чемпионат по сумме очков.",
+      "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_07_championship-tile.png",
+        "sourceImage": "activity_07_championship-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "championship-street",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/bfb0804c4c85002a799f5db84d5aa2a0683bc3b9-883x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_08_time_attack",
+      "number": "08",
+      "kind": "time_attack",
+      "title": "Yukimi Time Attack",
+      "points": "3",
+      "conditionHtml": "Super Hot Hatch, B 600: 01:10.000 или быстрее. Награда: Wheelspin.",
+      "howHtml": "Пройдите круг не медленнее цели.",
+      "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_08_time_attack-tile.png",
+        "sourceImage": "activity_08_time_attack-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "time-attack",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/50b67437bbadbb0ed7bc6553dc7375ad2a3ee62e-882x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_09_time_attack",
+      "number": "09",
+      "kind": "time_attack",
+      "title": "Soni Time Attack",
+      "points": "3",
+      "conditionHtml": "Super Hot Hatch, B 600: 01:05.000 или быстрее. Награда: Wheelspin.",
+      "howHtml": "Пройдите круг не медленнее цели.",
+      "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_09_time_attack-tile.png",
+        "sourceImage": "activity_09_time_attack-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "time-attack",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/a4f2b07bd61138beb65f827c8d7f35d63068bebd-885x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_10_danger_sign",
+      "number": "10",
+      "kind": "danger_sign",
+      "title": "Seaside Heights",
+      "points": "2",
+      "conditionHtml": "Danger Sign: Classic Muscle, C 500; 120 м. Награда: Wheelspin.",
+      "howHtml": "Разгонитесь и прыгните не менее 120 м.",
+      "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_10_danger_sign-tile.png",
+        "sourceImage": "activity_10_danger_sign-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/4f8d9fe731400f92cb4635f3b0b0d6b07402e9fe-884x701.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_11_speed_trap",
+      "number": "11",
+      "kind": "speed_trap",
+      "title": "Main Street",
+      "points": "2",
+      "conditionHtml": "Speed Trap: Classic Muscle, C 500; 169 км/ч. Награда: Wheelspin.",
+      "howHtml": "Проедьте камеру на нужной скорости.",
+      "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_11_speed_trap-tile.png",
+        "sourceImage": "activity_11_speed_trap-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "speed-trap",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/3bbc7f1daaf17ca25b84dd8fb9f019d5ae89dce2-886x694.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_12_speed_zone",
+      "number": "12",
+      "kind": "speed_zone",
+      "title": "Matsumi Curve",
+      "points": "2",
+      "conditionHtml": "Speed Zone: Classic Muscle, C 500; 120,7 км/ч. Награда: Wheelspin.",
+      "howHtml": "Удерживайте требуемую среднюю скорость.",
+      "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_12_speed_zone-tile.png",
+        "sourceImage": "activity_12_speed_zone-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": null,
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/e778cedad949e6f350a488aa53fafd29b5bfa128-884x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_13_trial",
+      "number": "13",
+      "kind": "trial",
+      "title": "Mistle-toe to toe Racing",
+      "points": "10",
+      "conditionHtml": "The Trial: Mitsubishi, B 600. Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit. Награда: 2019 Zenvo TSR-S.",
+      "howHtml": "Победите в командном чемпионате.",
+      "tuneHtml": "2004 Mitsubishi Lancer Evolution VIII MR: 143 691 660",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_13_trial-tile.png",
+        "sourceImage": "activity_13_trial-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "trial",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/dfc72f1ac210ba1ccc1b4303abb1781b375329ef-882x1416.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка зимней недели"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "community",
+        "vehicleTune": "community",
+        "visual": "community"
+      },
+      "missingFields": []
+    },
+    {
+      "id": "activity_14_monthly_rivals",
+      "number": "14",
+      "kind": "monthly_rivals",
+      "title": "Monthly Rivals — Yukimi Circuit",
+      "points": "4 за серию",
+      "conditionHtml": "Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Награда: Super Wheelspin.",
+      "howHtml": "Пройдите чистый круг на указанной трассе. Результат засчитывается для всех четырёх сезонов серии.",
+      "tuneHtml": "Тюнинг не требуется.",
+      "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Winter</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Winter breakdown</a>",
+      "visual": {
+        "image": "activity_13_monthly_rivals-tile.png",
+        "sourceImage": "activity_13_monthly_rivals-source.png",
+        "orientation": "horizontal",
+        "typeIconKey": "monthly-rivals",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png",
+        "sourceLabel": "ForzaLabs · точная плитка декабрьского Monthly Rivals Yukimi Circuit; сохранена побайтно"
+      },
+      "completeness": {
+        "condition": "confirmed",
+        "solution": "confirmed",
+        "vehicleTune": "not_applicable",
+        "visual": "community"
+      },
+      "missingFields": []
+    }
+  ],
+  "locales": {
+    "en": {
+      "reportTitle": "Forza Horizon 6: Series 8 “Horizon Holidays” — Winter",
+      "seasonDisplay": "Winter",
+      "activities": {
+        "activity_01_weekly": {
+          "title": "Rallying Challenge",
+          "points": "5",
+          "conditionHtml": "In the 2011 Subaru WRX STI: own and drive it; earn 3 Ultimate Wreckage Skills; win a Dirt Race; earn 4 Danger Sign stars. Reward: 150,000 CR.",
+          "howHtml": "Complete the chapters in order; stars add up across jumps.",
+          "tuneHtml": "2011 Subaru WRX STI: 513 969 894"
+        },
+        "activity_02_daily": {
+          "title": "7 Daily Challenges",
+          "points": "7 (1 per day)",
+          "conditionHtml": "<ol><li><strong>Dec 17:</strong> complete a Road Race.</li><li><strong>Dec 18:</strong> earn 3 Clean Racing Skills.</li><li><strong>Dec 19:</strong> earn 3 Drift or E-Drift Skills.</li><li><strong>Dec 20:</strong> earn 3 Speed Skills.</li><li><strong>Dec 21:</strong> beat a Rival’s ghost.</li><li><strong>Dec 22:</strong> complete 1 Drift Attack lap.</li><li><strong>Dec 23:</strong> earn at least 1 Drift Zone star.</li></ol>Reward: 20,000 CR per challenge.",
+          "howHtml": "Each challenge opens at 14:30 UTC on its listed day and remains available for 7 days.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_03_photo": {
+          "title": "#CastleInTheSnow",
+          "points": "2",
+          "conditionHtml": "Photograph any Porsche at Hirosaki Castle. Reward: “Merry Christmas” car horn.",
+          "howHtml": "Use photo mode at the castle in a Porsche.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_04_collectibles": {
+          "title": "Holiday Spirit",
+          "points": "3",
+          "conditionHtml": "Smash 15 Holiday Trees at Horizon Stadium. Reward: 1992 Honda NSX-R and Holiday Spirit badge.",
+          "howHtml": "Find the trees inside the stadium.",
+          "tuneHtml": "No tune required."
+        },
+        "activity_05_eventlab": {
+          "title": "FCG Creative Clash Boardwalk",
+          "points": "5",
+          "conditionHtml": "Dirt Race, any car B 600. Reward: “If in doubt, flat out” Forza Link.",
+          "howHtml": "Complete the EventLab.",
+          "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283"
+        },
+        "activity_06_championship": {
+          "title": "Up to Snow Good",
+          "points": "5",
+          "conditionHtml": "Cross Country: Total AWD, B 600. Wind Farm, Soni Highlands, Oka. Reward: 2017 Ford GT.",
+          "howHtml": "Win the championship on points.",
+          "tuneHtml": "2018 Mercedes-Benz X-Class: 593 686 722"
+        },
+        "activity_07_championship": {
+          "title": "Not So Silent Nights",
+          "points": "5",
+          "conditionHtml": "Street: Retro Super Saloons, B 600. Matsumi Climb, Minami Chase, Rainbow Bridge Descent. Reward: 1968 Alfa Romeo 33 Stradale.",
+          "howHtml": "Win the championship on points.",
+          "tuneHtml": "1990 Mercedes-Benz 190E 2.5-16 Evolution II: 951 076 283"
+        },
+        "activity_08_time_attack": {
+          "title": "Yukimi Time Attack",
+          "points": "3",
+          "conditionHtml": "Super Hot Hatch, B 600: 01:10.000 or faster. Reward: Wheelspin.",
+          "howHtml": "Complete a lap within the target.",
+          "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645"
+        },
+        "activity_09_time_attack": {
+          "title": "Soni Time Attack",
+          "points": "3",
+          "conditionHtml": "Super Hot Hatch, B 600: 01:05.000 or faster. Reward: Wheelspin.",
+          "howHtml": "Complete a lap within the target.",
+          "tuneHtml": "2013 Mercedes-Benz A 45 AMG: 947 984 645"
+        },
+        "activity_10_danger_sign": {
+          "title": "Seaside Heights",
+          "points": "2",
+          "conditionHtml": "Danger Sign: Classic Muscle, C 500; 120 m. Reward: Wheelspin.",
+          "howHtml": "Build speed and jump at least 120 m.",
+          "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169"
+        },
+        "activity_11_speed_trap": {
+          "title": "Main Street",
+          "points": "2",
+          "conditionHtml": "Speed Trap: Classic Muscle, C 500; 105 mph. Reward: Wheelspin.",
+          "howHtml": "Pass the trap at the target speed.",
+          "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169"
+        },
+        "activity_12_speed_zone": {
+          "title": "Matsumi Curve",
+          "points": "2",
+          "conditionHtml": "Speed Zone: Classic Muscle, C 500; 75 mph. Reward: Wheelspin.",
+          "howHtml": "Maintain the required average speed.",
+          "tuneHtml": "1979 Chevrolet Camaro Z28: 156 063 169"
+        },
+        "activity_13_trial": {
+          "title": "Mistle-toe to toe Racing",
+          "points": "10",
+          "conditionHtml": "The Trial: Mitsubishi, B 600. Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit. Reward: 2019 Zenvo TSR-S.",
+          "howHtml": "Win the team championship.",
+          "tuneHtml": "2004 Mitsubishi Lancer Evolution VIII MR: 143 691 660"
+        },
+        "activity_14_monthly_rivals": {
+          "title": "Monthly Rivals — Yukimi Circuit",
+          "points": "4 per series",
+          "conditionHtml": "Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Reward: Super Wheelspin.",
+          "howHtml": "Post a clean lap on the circuit. Completion counts across all four seasons of the series.",
+          "tuneHtml": "No tune required."
+        }
+      }
+    }
+  },
+  "openItems": []
+}
