@@ -17,7 +17,7 @@
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2026-12-25T06:04:18+07:00",
+  "lastContentUpdate": "2026-12-25T07:27:19+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
@@ -30,22 +30,20 @@
       "tuneHtml": "2019 Porsche 911 Carrera S: 181 186 597",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/55aaf6b4836ec5643f44e52fec1821304269a07c-882x1417.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_02_daily",
@@ -84,22 +82,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/abe352800def14b453092bf60163d885c08aa83c-884x1416.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_04_treasure",
@@ -112,22 +108,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_04_treasure-tile.png",
+        "sourceImage": "activity_04_treasure-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/87f51343c67b1d9c3083469ef21e2830a75fdda8-886x1411.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_05_championship",
@@ -140,22 +134,20 @@
       "tuneHtml": "2018 Mercedes-Benz X-Class: 593 686 722",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_05_championship-tile.png",
+        "sourceImage": "activity_05_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/2bea2f187ba80a3663a09169e4bb652fc8683fb5-885x700.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_06_championship",
@@ -168,22 +160,20 @@
       "tuneHtml": "2021 BMW M4 Competition Coupé: 699 494 028",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f53dd7df80e8f5ef8622b876873aa18b9c601d68-884x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_07_drift_attack",
@@ -196,22 +186,20 @@
       "tuneHtml": "2022 Mazda MX-5 Miata RF: 158 000 499",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_07_drift_attack-tile.png",
+        "sourceImage": "activity_07_drift_attack-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/7d2f603c68761ca8ecf867b7951b59d243812962-884x700.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_08_danger_sign",
@@ -224,22 +212,20 @@
       "tuneHtml": "1985 Toyota Sprinter Trueno GT Apex: 168 525 807",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_08_danger_sign-tile.png",
+        "sourceImage": "activity_08_danger_sign-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/289352c9ebb16887560913e84fb4a4a0b5dfd525-885x697.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_09_drift_zone",
@@ -252,22 +238,20 @@
       "tuneHtml": "1985 Toyota Sprinter Trueno GT Apex: 168 525 807",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_09_drift_zone-tile.png",
+        "sourceImage": "activity_09_drift_zone-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c388ca7ab39720b919c8c7ce613b0581ee1af2e3-884x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_10_trailblazer",
@@ -280,22 +264,20 @@
       "tuneHtml": "1985 Toyota Sprinter Trueno GT Apex: 168 525 807",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_10_trailblazer-tile.png",
+        "sourceImage": "activity_10_trailblazer-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/bb9de141647e2371e26f41aec896e94ed7e297f4-883x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_11_seasonal_job",
@@ -308,22 +290,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_11_seasonal_job-tile.png",
+        "sourceImage": "activity_11_seasonal_job-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/00077ae67f6f1e1072649a110375f7e2ad6b6c1a-884x699.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_12_trial",
@@ -336,22 +316,20 @@
       "tuneHtml": "1995 Toyota MR2 GT: 102 039 511",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_12_trial-tile.png",
+        "sourceImage": "activity_12_trial-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/ccb859cb6720402eb0d3ec08dc5fa56af25efa5a-881x1415.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_13_horizon_play",
@@ -364,22 +342,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Spring</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring guide</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Spring breakdown</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_13_horizon_play-tile.png",
+        "sourceImage": "activity_13_horizon_play-source.png",
         "orientation": "horizontal",
         "typeIconKey": "horizon-play",
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f84e720f604d08579ef16e75d65cf8275d679658-882x698.png",
+        "sourceLabel": "ForzaLabs · точная игровая плитка Spring, визуально проверена"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_14_monthly_rivals",
@@ -514,90 +490,5 @@
       }
     }
   },
-  "openItems": [
-    {
-      "activityId": "activity_01_weekly",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_03_photo",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_04_treasure",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_championship",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_06_championship",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_07_drift_attack",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_08_danger_sign",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_09_drift_zone",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_10_trailblazer",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_11_seasonal_job",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_12_trial",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_13_horizon_play",
-      "field": "visual",
-      "reason": "Точная игровая плитка Spring не найдена.",
-      "nextCheck": "Проверить актуальные источники или получить полный исходный скриншот плитки.",
-      "status": "missing"
-    }
-  ]
+  "openItems": []
 }
