@@ -5,7 +5,7 @@
     "surface": "dashboard",
     "title": "Forza Horizon 6: Series 8 «Horizon Holidays» — Весна",
     "description": "Сезон действует до 2026-12-31T21:30:00+07:00",
-    "generatedAt": "2026-12-25T07:27:19.0000000+07:00",
+    "generatedAt": "2026-12-29T07:59:18.0000000+07:00",
     "blocks": [
       {
         "id": "activity_01_weekly",
@@ -115,7 +115,7 @@
   "snapshot": {
     "version": 1,
     "status": "ready",
-    "generatedAt": "2026-12-25T07:27:19.0000000+07:00",
+    "generatedAt": "2026-12-29T07:59:18.0000000+07:00",
     "datasets": {
       "publicationMetrics": {
         "title": "Динамика аудитории",
@@ -168,11 +168,11 @@
             "githubViews": 5411
           },
           {
-            "runId": "fh6-20261225-060018-310621",
-            "collectedAt": "2026-12-25T06:06:45.6821519+07:00",
+            "runId": "fh6-20261225-072737-764686",
+            "collectedAt": "2026-12-25T07:30:10.0303162+07:00",
             "steamViews": 1480,
             "steamFavorites": 87,
-            "githubViews": 5437
+            "githubViews": 5438
           }
         ]
       }
@@ -181,7 +181,7 @@
   },
   "sources": [],
   "package_info": {
-    "generated_at": "2026-12-25T07:27:19.0000000+07:00",
+    "generated_at": "2026-12-29T07:59:18.0000000+07:00",
     "workflow": "fh6-season-maintainer",
     "state_file": "data/current-season.json"
   }

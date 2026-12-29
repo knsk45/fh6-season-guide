@@ -8,13 +8,6 @@
   },
   "snapshots": [
     {
-      "runId": "fh6-20261031-060000-999099",
-      "collectedAt": "2026-10-31T06:05:35.2465737+07:00",
-      "steamViews": 1371,
-      "steamFavorites": 83,
-      "githubViews": 3941
-    },
-    {
       "runId": "fh6-20261101-060001-060431",
       "collectedAt": "2026-11-01T06:04:32.5996186+07:00",
       "steamViews": 1374,
@@ -426,7 +419,14 @@
       "steamViews": 1480,
       "steamFavorites": 87,
       "githubViews": 5437
+    },
+    {
+      "runId": "fh6-20261225-072737-764686",
+      "collectedAt": "2026-12-25T07:30:10.0303162+07:00",
+      "steamViews": 1480,
+      "steamFavorites": 87,
+      "githubViews": 5438
     }
   ],
-  "updatedAt": "2026-12-25T06:06:45.8482354+07:00"
+  "updatedAt": "2026-12-25T07:30:10.1918585+07:00"
 }
