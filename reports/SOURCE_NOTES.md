@@ -7807,3 +7807,64 @@ Daily: официальная таблица начинает с Gift Drop, а I
 - `activity_14_monthly_rivals`: Просмотрена целая плитка «Monthly Rivals — Yukimi Circuit»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают SHA-256 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b.
 
 Декабрьский Monthly Rivals Yukimi сохранён без изменения байтов. Визуальные проверки показывают целые игровые плитки без заменителей; игровые испытания не проводились.
+
+## 2026-12-30T06:01:00+07:00 — текущий редакционный аудит (в процессе)
+
+Официальная Playlist открыта: заголовок Horizon Holidays Spring 24–31 декабря. Канонический конец 31 декабря 21:30 +07 ещё впереди; предварительные сведения следующей серии не являются активным сезоном. lastContentUpdate не менялся.
+
+- `fandom_series_category`: прямое открытие недоступно.
+- `fandom_current`: прямое открытие недоступно.
+- `forza_playlist`: https://forza.net/fh6playlists — официальный заголовок подтверждает Spring 24–31 декабря.
+- `forza_news`: https://forza.net/news — индекс открыт, среди новых материалов анонс Racers Paradise на январь.
+- `forza_support_release_notes`: настроенный раздел напрямую недоступен.
+- `forza_support_known_issues`: https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues — страница открыта.
+- `forza_forums_official`: настроенный адрес перенаправляет на страницу закрытия форумов.
+- `reddit_forzahorizon`: https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/ — найден недельный Spring breakdown.
+- `reddit_forzahorizon6`: https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/ — найден недельный Spring guide.
+- `reddit_forza`: https://www.reddit.com/r/forza/comments/1ysz0zh/fh6_spring_information_thread_series_8/ — найден Spring Information Thread с переходом 31 декабря 14:30 UTC.
+- `reddit_forzatune`: индекс открыт, но выдача устарела; поиск текущей недели продолжается.
+- `forza_horizon_hub`: https://forzahorizonhub.com/ — главная открыта, карта и реестр.
+- `forza_labs_collector`: https://forza.labsgg.com/collector-tool — открыт инструмент коллекции.
+- `forza_labs_map`: https://forza.labsgg.com/interactive-map — открыта карта.
+- `escorenews_fh6`: прямое открытие недоступно; поиск продолжается.
+- `dungg_playlist`: плейлист недоступен; поиск нашёл https://www.youtube.com/watch?v=7gdivmL1fVA с таймкодами Spring Series 8 от 24 декабря. Просмотр видео не утверждается.
+
+### Завершение проверки 2026-12-30T06:02:34+07:00
+
+Все обязательные источники проверены поиском и открытием доступных страниц; недоступность отмечена явно. Источник source-diff.json лишь подсказал изменившиеся источники. Первый Daily: официальный Gift Drop, оба свежих Reddit-гайда — Barrel Roll; расхождение не разрешено, существующее официальное условие сохранено. Остальные шесть совпадают. Официальный Drift Attack Mazda S1 соответствует плитке; Information Thread ошибочно указывает Japan B. Переход серии не выполнялся.
+
+- `fandom_series_category` — unavailable: https://forza.fandom.com/wiki/Category:Series_(FH6) — Прямое открытие и поиск заблокированы; сведения Fandom прочитать не удалось.
+- `fandom_current` — unavailable: https://forza.fandom.com/ — Главная и поиск заблокированы; актуальную страницу Fandom прочитать не удалось.
+- `forza_playlist` — checked: https://forza.net/fh6playlists — Открыта официальная шапка Spring 24–31 декабря и строки S08: Winning Carrera, семь Daily, Photo, соревнования, Trial; S09 присутствует заранее.
+- `forza_news` — checked: https://forza.net/news/forza-horizon-6-series-8 — Открыты индекс и анонс Horizon Holidays; Spring Porsche 1989 и трасса Yukimi. Материалы следующей серии предварительные.
+- `forza_support_release_notes` — checked: https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026 — Настроенный раздел недоступен; открыты официальные FH6 notes 30 ноября для Horizon Holidays и Yukimi.
+- `forza_support_known_issues` — checked: https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues — Страница открыта; поиск Festival Playlist совпадений не нашёл.
+- `forza_forums_official` — checked: https://forums.forza.net/tag/official-info/1731 — Настроенная страница перенаправлена на официальное сообщение о закрытии форума; объявления недели нет.
+- `reddit_forzahorizon` — checked: https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/ — Spring breakdown 24 декабря; обсуждение отмечает различие первого Daily с официальным сайтом.
+- `reddit_forzahorizon6` — checked: https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/ — Spring guide 24–31 декабря: главы Weekly, семь Daily и рекомендации; первый Daily Barrel Roll отличается от официального Gift Drop.
+- `reddit_forza` — checked: https://www.reddit.com/r/forza/comments/1ysz0zh/fh6_spring_information_thread_series_8/ — Spring Information Thread: смена 31 декабря 14:30 UTC, семь Daily, Trial Toyota B, Yukimi Monthly; первый Daily Barrel Roll.
+- `reddit_forzatune` — no_current_item: https://www.reddit.com/r/ForzaTune/ — Открыт индекс с устаревшей выдачей; поиск Spring Series 8 не подтвердил текущую публикацию в этом сообществе.
+- `forza_horizon_hub` — checked: https://forzahorizonhub.com/map/treasure-car — Открыты главная и справочник: Spring 24–31 декабря, недельное сокровище Sotoyama.
+- `forza_labs_collector` — checked: https://forza.labsgg.com/collector-tool — Открыт инструмент коллекции; отдельно проверена series/details для плиток Spring, не доказательство внутриигрового теста.
+- `forza_labs_map` — checked: https://forza.labsgg.com/interactive-map — Открыта интерактивная карта; она не подтверждает отдельные игровые плитки.
+- `escorenews_fh6` — unavailable: https://escorenews.com/en/games/forza-horizon-6 — Раздел напрямую недоступен; поиск не подтвердил текущий Spring-гайд.
+- `dungg_playlist` — checked: https://www.youtube.com/watch?v=7gdivmL1fVA — Прямое открытие плейлиста и видео недоступно; поисковая выдача показывает DungG Spring Series 8 от 24 декабря с таймкодами Weekly–Trial; просмотр видео не утверждается.
+
+### Визуалы окончательного состояния
+
+- `activity_01_weekly`: Просмотрена целая плитка «Winning Carrera»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 69c5fe1e8c62b808439640de9b9a59a52a9256f56b9def7c111b10479e21f5c3
+- `activity_02_daily`: Daily: текстовый список; публичная плитка и исходник отсутствуют намеренно. SHA-256: отсутствует (Daily)
+- `activity_03_photo`: Просмотрена целая плитка «#NissanHoliday»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 8a9b0474d63d2d9dfe4c4e20c177829a71cb2f4f0d4ba73dda53cebe21b93b3d
+- `activity_04_treasure`: Просмотрена целая плитка «Sotoyama Region»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 8ca4abc9267c2bacc10fb274aad09ba140806c1fd5edb38e2a98308cc3dc3ceb
+- `activity_05_championship`: Просмотрена целая плитка «Yule Ready for This!»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 0a4bc3178e7fa9771a00c4b76e3ad9d48fd249485e5983cfe0a4618e1b0a45a5
+- `activity_06_championship`: Просмотрена целая плитка «Make it Rein»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 6ccc5ce6c9bf1d3f4f797800b90bb0618ad56ee04a8368ccc6100a518c672715
+- `activity_07_drift_attack`: Просмотрена целая плитка «Yukimi Drift Attack»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: b0915de62e093475ea2e777ff6daf7d2dadea0b2df63f975175c24257dda1c84
+- `activity_08_danger_sign`: Просмотрена целая плитка «Alpine Heights»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: a85458bd3f938a1e258beef3174124356a34e15950d39e8601caeb383067cc43
+- `activity_09_drift_zone`: Просмотрена целая плитка «Nukabira Turn»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 5e8ff233a51b03a8c37004ec89def5b527a11498d52fa4a2fe84288e93aed07a
+- `activity_10_trailblazer`: Просмотрена целая плитка «Nachi Falls»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 01c93c9f56a4255ef17c3128497fe14f9b3a743f8658cd3ca829880eeb23eca7
+- `activity_11_seasonal_job`: Просмотрена целая плитка «Tokyo City Food Delivery»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: 2eaed5034708140b26ae3f3bbc2de6c917dd37fdf243cd1414369e48d9144218
+- `activity_12_trial`: Просмотрена целая плитка «Toying Around»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: ea0ac962e3760971308de6c4105d44e30fc979876c6b889ee6e079a70f0e661c
+- `activity_13_horizon_play`: Просмотрена целая плитка «Horizon Stunt Party»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. SHA-256: ecedfcfe5f09bf3037903683c16ce4fc2a336fd90ee9a183622e38c56939d3c3
+- `activity_14_monthly_rivals`: Просмотрена целая плитка «Monthly Rivals — Yukimi Circuit»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. Декабрьский Yukimi сохранён без изменения байтов. SHA-256: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b
+
+Просмотрены локальные целые плитки; игровые испытания не проводились. lastContentUpdate не менялся.

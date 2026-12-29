@@ -5,7 +5,7 @@
     "surface": "dashboard",
     "title": "Forza Horizon 6: Series 8 «Horizon Holidays» — Весна",
     "description": "Сезон действует до 2026-12-31T21:30:00+07:00",
-    "generatedAt": "2026-12-29T07:59:18.0000000+07:00",
+    "generatedAt": "2026-12-30T06:02:34.0000000+07:00",
     "blocks": [
       {
         "id": "activity_01_weekly",
@@ -115,7 +115,7 @@
   "snapshot": {
     "version": 1,
     "status": "ready",
-    "generatedAt": "2026-12-29T07:59:18.0000000+07:00",
+    "generatedAt": "2026-12-30T06:02:34.0000000+07:00",
     "datasets": {
       "publicationMetrics": {
         "title": "Динамика аудитории",
@@ -125,34 +125,6 @@
         },
         "description": "График показывает последний успешный замер за каждый из последних семи календарных дней по времени Красноярска.",
         "rows": [
-          {
-            "runId": "fh6-20261219-060018-705224",
-            "collectedAt": "2026-12-19T06:06:32.8118385+07:00",
-            "steamViews": 1468,
-            "steamFavorites": 87,
-            "githubViews": 5319
-          },
-          {
-            "runId": "fh6-20261220-060014-746715",
-            "collectedAt": "2026-12-20T06:05:42.0355355+07:00",
-            "steamViews": 1469,
-            "steamFavorites": 87,
-            "githubViews": 5347
-          },
-          {
-            "runId": "fh6-20261221-060014-669154",
-            "collectedAt": "2026-12-21T06:06:24.6006782+07:00",
-            "steamViews": 1473,
-            "steamFavorites": 87,
-            "githubViews": 5371
-          },
-          {
-            "runId": "fh6-20261222-060012-353928",
-            "collectedAt": "2026-12-22T06:05:55.2234065+07:00",
-            "steamViews": 1476,
-            "steamFavorites": 87,
-            "githubViews": 5388
-          },
           {
             "runId": "fh6-20261223-060012-185731",
             "collectedAt": "2026-12-23T06:05:18.5352934+07:00",
@@ -173,6 +145,13 @@
             "steamViews": 1480,
             "steamFavorites": 87,
             "githubViews": 5438
+          },
+          {
+            "runId": "fh6-20261229-075713-865153",
+            "collectedAt": "2026-12-29T08:02:06.5276179+07:00",
+            "steamViews": 1484,
+            "steamFavorites": 88,
+            "githubViews": 5515
           }
         ]
       }
@@ -181,7 +160,7 @@
   },
   "sources": [],
   "package_info": {
-    "generated_at": "2026-12-29T07:59:18.0000000+07:00",
+    "generated_at": "2026-12-30T06:02:34.0000000+07:00",
     "workflow": "fh6-season-maintainer",
     "state_file": "data/current-season.json"
   }
