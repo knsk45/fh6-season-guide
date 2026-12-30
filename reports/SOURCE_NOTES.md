@@ -7868,3 +7868,58 @@ Daily: официальная таблица начинает с Gift Drop, а I
 - `activity_14_monthly_rivals`: Просмотрена целая плитка «Monthly Rivals — Yukimi Circuit»; подпись и тип соответствуют активности; исходник и подготовленный файл побайтно совпадают. Декабрьский Yukimi сохранён без изменения байтов. SHA-256: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b
 
 Просмотрены локальные целые плитки; игровые испытания не проводились. lastContentUpdate не менялся.
+
+## 2026-12-31T06:01:00+07:00 — живой редакционный аудит
+
+Официальная Playlist открыта: Horizon Holidays Spring 24–31 декабря. На момент проверки канонический endAt 31 декабря 21:30 +07 ещё впереди; новая серия не выбирается. lastContentUpdate не менялся.
+
+- fandom_series_category и fandom_current: прямые адреса недоступны через веб-инструмент.
+- forza_playlist: https://forza.net/fh6playlists — официальный заголовок Spring 24–31 декабря.
+- forza_news: https://forza.net/news — открыт индекс; опубликован анонс Racers Paradise на январь, он не заменяет текущую неделю.
+- forza_support_release_notes: настроенный раздел недоступен напрямую.
+- forza_support_known_issues: настроенная страница открыта.
+- forza_forums_official: настроенный адрес перенаправляет на сообщение о закрытии форумов.
+- reddit_forzahorizon, reddit_forzahorizon6, reddit_forza: открыты индексы и найдены Spring breakdown, guide и Information Thread за текущую неделю.
+- reddit_forzatune: индекс открылся с устаревшей выдачей; проверка текущего поста продолжается.
+- forza_horizon_hub, forza_labs_collector, forza_labs_map: настроенные страницы открыты; карты и коллекция сами по себе не подтверждают условия плиток.
+- escorenews_fh6 и dungg_playlist: настроенные адреса недоступны напрямую; поисковая выдача показывает отдельное видео DungG от 24 декабря, просмотр видео не утверждается.
+
+### Завершение аудита 2026-12-31T06:02:15+07:00
+
+- `fandom_series_category` — unavailable: https://forza.fandom.com/wiki/Category:Series_(FH6) — Страница категории недоступна через веб-инструмент; поиск Fandom заблокирован robots.txt.
+- `fandom_current` — unavailable: https://forza.fandom.com/ — Главная Fandom недоступна через веб-инструмент; поиск заблокирован robots.txt.
+- `forza_playlist` — checked: https://forza.net/fh6playlists — Официальная шапка Horizon Holidays Spring 24–31 декабря; строки S08 содержат Winning Carrera и семь Daily, начиная с Gift Drop.
+- `forza_news` — checked: https://forza.net/news — Открыт индекс; статья Horizon Holidays подтверждает Series 8, январский Racers Paradise является анонсом.
+- `forza_support_release_notes` — unavailable: https://support.forza.net/hc/en-us/sections/360000121153-Release-Notes-and-Known-Issues — Настроенный раздел недоступен при открытии; отдельная статья не засчитывается вместо раздела.
+- `forza_support_known_issues` — checked: https://support.forza.net/hc/en-us/articles/51701860097811-Forza-Horizon-6-Known-Issues — Открыта официальная страница известных проблем FH6.
+- `forza_forums_official` — no_current_item: https://forums.forza.net/tag/official-info/1731 — Настроенный адрес перенаправляет на официальное сообщение о закрытии форумов; текущего объявления нет.
+- `reddit_forzahorizon` — checked: https://www.reddit.com/r/ForzaHorizon/ — Открыт Spring breakdown 24–31 декабря: Weekly Porsche, семь Daily и чемпионаты; https://www.reddit.com/r/ForzaHorizon/comments/1yslr42/fh6_series_8_spring_breakdown_and_rewards/
+- `reddit_forzahorizon6` — checked: https://www.reddit.com/r/ForzaHorizon6/ — Открыт Spring guide 24–31 декабря с главами Weekly и рекомендациями: https://www.reddit.com/r/ForzaHorizon6/comments/1yslm1z/fh6_series_8_spring_festival_playlist_guide/
+- `reddit_forza` — checked: https://www.reddit.com/r/forza/ — Открыт Spring Information Thread: окончание 31 декабря 14:30 UTC, семь Daily, Trial Toyota B и Yukimi Monthly: https://www.reddit.com/r/forza/comments/1ysz0zh/fh6_spring_information_thread_series_8/
+- `reddit_forzatune` — no_current_item: https://www.reddit.com/r/ForzaTune/ — Индекс открыт с устаревшей выдачей; поиск Spring Series 8 не нашёл подтверждённого текущего поста.
+- `forza_horizon_hub` — checked: https://forzahorizonhub.com/ — Открыты главная и справочник сокровищ; карта не является подтверждением точной плитки.
+- `forza_labs_collector` — checked: https://forza.labsgg.com/collector-tool — Открыт инструмент коллекции автомобилей; не подтверждает условия отдельной карточки.
+- `forza_labs_map` — checked: https://forza.labsgg.com/interactive-map — Открыта интерактивная карта; она не подтверждает точную плитку.
+- `escorenews_fh6` — unavailable: https://escorenews.com/en/games/forza-horizon-6 — Настроенный раздел недоступен при открытии; поиск не подтвердил текущий Spring гайд.
+- `dungg_playlist` — unavailable: https://www.youtube.com/playlist?list=PLul9IRbs_3JgHPHVWOokS7lj4WXzekhrF — Настроенный YouTube плейлист недоступен; поиск отдельно показывает видео Spring Series 8 от 24 декабря https://www.youtube.com/watch?v=7gdivmL1fVA, просмотр не утверждается.
+
+Официальная таблица и Spring breakdown указывают Gift Drop первым Daily; Information Thread указывает Barrel Roll. Игровое расхождение не разрешено, существующее официальное условие сохранено. Остальные шесть Daily совпадают. Плитка Drift Attack показывает Mazda S1, в Information Thread ошибочно указано Japan B.
+
+### Визуалы финального состояния
+
+- `activity_01_weekly`: Просмотрена целая локальная плитка «Winning Carrera», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 69c5fe1e8c62b808439640de9b9a59a52a9256f56b9def7c111b10479e21f5c3
+- `activity_02_daily`: Daily проверен как текстовый список семи дней; публичная плитка и исходник отсутствуют намеренно. SHA-256: null
+- `activity_03_photo`: Просмотрена целая локальная плитка «#NissanHoliday», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 8a9b0474d63d2d9dfe4c4e20c177829a71cb2f4f0d4ba73dda53cebe21b93b3d
+- `activity_04_treasure`: Просмотрена целая локальная плитка «Sotoyama Region», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 8ca4abc9267c2bacc10fb274aad09ba140806c1fd5edb38e2a98308cc3dc3ceb
+- `activity_05_championship`: Просмотрена целая локальная плитка «Yule Ready for This!», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 0a4bc3178e7fa9771a00c4b76e3ad9d48fd249485e5983cfe0a4618e1b0a45a5
+- `activity_06_championship`: Просмотрена целая локальная плитка «Make it Rein», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 6ccc5ce6c9bf1d3f4f797800b90bb0618ad56ee04a8368ccc6100a518c672715
+- `activity_07_drift_attack`: Просмотрена целая локальная плитка «Yukimi Drift Attack», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: b0915de62e093475ea2e777ff6daf7d2dadea0b2df63f975175c24257dda1c84
+- `activity_08_danger_sign`: Просмотрена целая локальная плитка «Alpine Heights», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: a85458bd3f938a1e258beef3174124356a34e15950d39e8601caeb383067cc43
+- `activity_09_drift_zone`: Просмотрена целая локальная плитка «Nukabira Turn», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 5e8ff233a51b03a8c37004ec89def5b527a11498d52fa4a2fe84288e93aed07a
+- `activity_10_trailblazer`: Просмотрена целая локальная плитка «Nachi Falls», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 01c93c9f56a4255ef17c3128497fe14f9b3a743f8658cd3ca829880eeb23eca7
+- `activity_11_seasonal_job`: Просмотрена целая локальная плитка «Tokyo City Food Delivery», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: 2eaed5034708140b26ae3f3bbc2de6c917dd37fdf243cd1414369e48d9144218
+- `activity_12_trial`: Просмотрена целая локальная плитка «Toying Around», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: ea0ac962e3760971308de6c4105d44e30fc979876c6b889ee6e079a70f0e661c
+- `activity_13_horizon_play`: Просмотрена целая локальная плитка «Horizon Stunt Party», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. SHA-256: ecedfcfe5f09bf3037903683c16ce4fc2a336fd90ee9a183622e38c56939d3c3
+- `activity_14_monthly_rivals`: Просмотрена целая локальная плитка «Monthly Rivals — Yukimi Circuit», название и тип соответствуют активности; исходник и подготовленный файл совпадают по SHA-256. Декабрьский Yukimi сохранён без изменения байтов. SHA-256: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b
+
+Игровые испытания не проводились; lastContentUpdate не менялся.
