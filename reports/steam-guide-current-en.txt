@@ -3,66 +3,63 @@
 
 [i]The GitHub report link is in the guide overview above; it includes maps and screenshots.[/i]
 
-[h1]Series 8 'Horizon Holidays' — Spring[/h1]
-[b]Ends:[/b] 31.12.2026 21:30 (Krasnoyarsk) · [b]Activities:[/b] 14
+[h1]Series 9 'Legendary Explorers' — Summer[/h1]
+[b]Ends:[/b] 07.01.2027 21:30 (Krasnoyarsk) · [b]Activities:[/b] 13
 [b]The full report is checked daily; see the link above for the exact verification time.[/b]
 [i]Tune codes come from current community material and have not been tested in-game by this guide author.[/i]
 
-[h2]01. Winning Carrera · 5[/h2]
-In the 2019 Porsche 911 Carrera S: own and drive it; maintain 120 mph for 10 seconds; win a Road Race; complete a Yukimi Time Attack lap. Reward: 150,000 CR.
-[b]Car:[/b] 2019 Porsche 911 Carrera S: 181 186 597
+[h2]01. Without Compromise · 5[/h2]
+In the 1986 MG Metro 6R4: own and drive it; complete a Sekibe Time Attack lap; earn 3 Speed Zone stars; complete a Dirt Race. Reward: 150,000 CR.
+[b]Car:[/b] 1986 MG Metro 6R4: 157 739 975
 
 [h2]02. 7 Daily Challenges · 7 (1 per day)[/h2]
-• Dec 24: send a Gift Drop to another player.
-• Dec 25: finish round 3 of a Horizon Stunt Party.
-• Dec 26: complete a Cross Country Race.
-• Dec 27: earn 3 Kangaroo Skills.
-• Dec 28: earn at least 1 Trailblazer star.
-• Dec 29: earn at least 1 Speed Zone star.
-• Dec 30: spend 20,000 CR on upgrades.
-Reward: 20,000 CR per challenge.
+• Dec 31: earn 3 One Eighty Skills.
+• Jan 1: earn at least 1 star from Horizon Rush.
+• Jan 2: smash bamboo to earn a Bamboom Skill.
+• Jan 3: complete a run at any Drag Meet.
+• Jan 4: complete a Dirt Race.
+• Jan 5: earn a Hard Charger Skill.
+• Jan 6: redeem a Wheelspin or Super Wheelspin.
+Reward: 20,000 CR each.
 
-[h2]03. #NissanHoliday · 2[/h2]
-Photograph any Nissan at Sotoyama Ski Resort. Reward: “Merry Christmas!” Forza Link.
+[h2]03. #BridgingTheGap · 2[/h2]
+Photograph any S2 Class Legendary Car at the Ice Bridge in Yukimi Stadium. Reward: Explorer Hat.
 
-[h2]04. Sotoyama Region · 3[/h2]
-Follow the photo clue to find the treasure in Sotoyama Region. Reward: 100,000 CR.
+[h2]04. Yoshimura Circuit · 5[/h2]
+EventLab: any car. Reward: Short Cow Moo horn.
 
-[h2]05. Yule Ready for This! · 5[/h2]
-Cross Country: Pickups & 4x4s, B 600. Snow Forest, Tateyama Alpine, Takashiro. Reward: 2013 Lamborghini Veneno.
-[b]Car:[/b] 2018 Mercedes-Benz X-Class: 593 686 722
+[h2]05. 70s Cruising · 5[/h2]
+Road: 1970s cars, C 500. Shirakawa Circuit, Ito Sprint, Edo Circuit. Reward: 2019 Jimco #240 Fastball Racing Class 6100 Spec Trophy Truck.
+[b]Car:[/b] 1973 BMW 2002 Turbo: 139 320 882
 
-[h2]06. Make it Rein · 5[/h2]
-Street: BMW, A 700. Norikura Descent, Hokubu Ascent, Okishinaimura Run. Reward: 2019 Porsche 911 Carrera S.
-[b]Car:[/b] 2021 BMW M4 Competition Coupé: 699 494 028
+[h2]06. Twist and Turn · 5[/h2]
+Dirt: Retro Rally, C 500. Hirosaki Scramble, Takashiro Trail, Sunflower Scramble. Reward: 1986 MG Metro 6R4.
+[b]Car:[/b] 1994 Toyota Celica GT-Four ST205: 381 624 709
 
-[h2]07. Yukimi Drift Attack · 3[/h2]
-Mazda, S1 800: 140,000 points. Reward: Wheelspin.
-[b]Car:[/b] 2022 Mazda MX-5 Miata RF: 158 000 499
+[h2]07. Hitting the Streets · 5[/h2]
+Street: USA, B 600. Nachi Run, Festival Chase, Shimanoyama Charge. Reward: 1987 Buick Regal GNX.
+[b]Car:[/b] 2001 Acura Integra Type R: 133 576 980
 
-[h2]08. Alpine Heights · 2[/h2]
-Danger Sign: Japan, B 600; 200 m. Reward: Wheelspin.
-[b]Car:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
+[h2]08. Yukimi Drift Attack · 3[/h2]
+Dodge, A 700: 100,000 points. Reward: Wheelspin.
+[b]Car:[/b] 1970 Dodge Coronet Super Bee: 378 223 469
 
-[h2]09. Nukabira Turn · 2[/h2]
-Drift Zone: Japan, B 600; 55,000 points. Reward: Wheelspin.
-[b]Car:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
+[h2]09. Hirosaki Tangle · 2[/h2]
+Speed Zone: Dodge, A 700; 66.0 mph. Reward: Wheelspin.
+[b]Car:[/b] 2015 Dodge Challenger SRT Hellcat: 135 109 156
 
-[h2]10. Nachi Falls · 2[/h2]
-Trailblazer: Japan, B 600; 38 seconds. Reward: Wheelspin.
-[b]Car:[/b] 1985 Toyota Sprinter Trueno GT Apex: 168 525 807
+[h2]10. Farmland Falls · 2[/h2]
+Danger Sign: Dodge, A 700; 230 m. Reward: Wheelspin.
+[b]Car:[/b] 1970 Dodge Coronet Super Bee: 378 223 469
 
-[h2]11. Tokyo City Food Delivery · 3[/h2]
-Complete a full shift of Tokyo City Food Delivery. Reward: Shark Outfit.
+[h2]11. Modern Sights · 10[/h2]
+The Trial: Modern Supercars, A 700. Irokawa Circuit, Coastline Sprint, Daikoku Circuit. Reward: 1990 Mercedes-Benz 190 E 2.5-16 Evolution II.
+[b]Car:[/b] 2012 Nissan GT-R Black Edition (R35): 169 093 435
 
-[h2]12. Toying Around · 10[/h2]
-The Trial: Toyota, B 600. Yukimi Circuit, Highway Circuit, Electric Town Circuit. Reward: 1964 Jaguar Lightweight E-Type.
-[b]Car:[/b] 1995 Toyota MR2 GT: 102 039 511
+[h2]12. Horizon Stunt Party · 3[/h2]
+Complete any Horizon Stunt Party. Reward: Confused emote.
 
-[h2]13. Horizon Stunt Party · 3[/h2]
-Complete any Horizon Stunt Party. Reward: Pinball Machine car horn.
-
-[h2]14. Monthly Rivals — Yukimi Circuit · 4 per series[/h2]
-Yukimi Circuit: 1971 Datsun #46 V-Sport 1600 WTAC. Reward: Super Wheelspin.
+[h2]13. Monthly Rivals — Legend Island Circuit · 4 per series[/h2]
+Legend Island Circuit: 2005 Subaru Forester STi Version. Reward: Super Wheelspin.
 
 [b]Add this Steam guide to favourites:[/b] it is updated together with the Festival Playlist. Maps and location details are in the linked GitHub report above.

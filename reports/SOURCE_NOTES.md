@@ -7970,3 +7970,42 @@ Supplemental: открыта https://forza.labsgg.com/series/details: разде
 - `activity_14_monthly_rivals` — Просмотрена целая плитка «Monthly Rivals — Yukimi Circuit»: тип и название соответствуют карточке; исходник и подготовленный файл имеют одинаковый SHA-256. Источник: https://cdn.sanity.io/images/jr6fd40q/production/7a004f857230f9f900362e926534c542e01de7a3-883x698.png. Декабрьский Yukimi Circuit и чистый круг на 1971 Datsun подтверждены Spring Information Thread; сохранены исходные байты. SHA-256: 23cd8cb37643dc241bb0b17d0a582fae8b69ae16e835b33d2b2c3ea79bba167b
 
 Исходники и готовые файлы сохранены, включая месячную плитку; lastContentUpdate не менялся.
+
+## 2027-01-01 · редакционный аудит Series 9 Summer (Asia/Krasnoyarsk)
+
+В 10:30 +07 каноническая Spring Series 8 уже закончилась 31.12 в 21:30. Официальная страница https://forza.net/fh6playlists, проверенная после перехода, прямо называет Legendary Explorers — Summer (31 декабря — 7 января), а её таблица перечисляет актуальные задания. https://forza.net/en-CA/news/forza-horizon-6-series-9 подтверждает начало Series 9 31 декабря. https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/ подтверждает смену 7 января в 14:30 UTC, все семь Daily и Monthly Rivals Legend Island Circuit. https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/ содержит условия и рекомендации недели; https://www.reddit.com/r/ForzaHorizon/comments/1yy42r1/fh6_series_9_summer_breakdown_and_rewards/ подтверждает условия, очки и фото игровой сводки. Старая декабрьская Monthly Rivals — другая активность, перенос её плитки запрещён.
+
+Проверка обязательных источников 01.01.2027, 10:30–10:35 +07:
+
+- `fandom_series_category`, `fandom_current`: HTTP 403, поиск и открытие также заблокированы; сведений о текущей неделе из Fandom нет.
+- `forza_playlist`: https://forza.net/fh6playlists, активная Summer 31.12–07.01; официальная таблица перечисляет задания и награды.
+- `forza_news`: https://forza.net/news и статья https://forza.net/en-CA/news/forza-horizon-6-series-9 подтверждают начало Series 9 и новые автомобили.
+- `forza_support_release_notes`: обязательная директория ответила 403; отдельная статья https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026 описывает объединённый патч Series 8/9 и награды; она не заменяет проверку заблокированного URL.
+- `forza_support_known_issues`: прямой запрос из среды 403, веб-просмотр статьи от 19.11 доступен; перечислены проблемы импорта винилов и запуска PC.
+- `forza_forums_official`: исходный форум недоступен, перенаправление ведёт на https://forza.net/forums с сообщением о закрытии форума, а не к недельному анонсу.
+- `reddit_forzahorizon`: свежий разбор https://www.reddit.com/r/ForzaHorizon/comments/1yy42r1/fh6_series_9_summer_breakdown_and_rewards/ подтверждает задания и очки.
+- `reddit_forzahorizon6`: https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/ содержит главы, дни и текущие рекомендации тюнинга.
+- `reddit_forza`: https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/ подтверждает недельные задания и конец в 14:30 UTC 7 января.
+- `reddit_forzatune`: раздел и поиск просмотрены; отдельный свежий пост Series 9 не найден, коды взяты из указанного недельного руководства, не из старой недели.
+- `forza_horizon_hub`: главная https://forzahorizonhub.com/ ещё показывает Horizon Holidays; https://forzahorizonhub.com/map/speed-zone содержит Hirosaki Tangle, обычные звёзды карты не подменяют сезонный порог.
+- `forza_labs_collector`: https://forza.labsgg.com/collector-tool содержит список машин, включая 2019 Jimco; источник не подтверждает игровые плитки.
+- `forza_labs_map`: https://forza.labsgg.com/interactive-map содержит категории маркеров и карту; сезонные условия не заменяет.
+- `escorenews_fh6`: URL ответил 403, актуальный материал не прочитан.
+- `dungg_playlist`: в полученном HTML плейлиста обнаружен выпуск «Summer Season Series 9 Full Guide», https://www.youtube.com/watch?v=X00NlvPUaLI; сам ролик через веб-инструмент недоступен, его содержание не проверено.
+
+Дополнительный источник https://forza.labsgg.com/series/details в полученном в 10:30 сыром ответе содержит Legendary Explorers Summer и ссылки на изображения ниже; поисковый веб-кэш этой же страницы устарел и показывает Series 8 Winter. Сами байты CDN не получены: DNS из изолированной среды недоступен, веб-инструмент также не открыл изображения. Ни один URL не выдан за проверенную плитку. Daily намеренно текстовый; у остальных 12 карточек оба файла отсутствуют, поля visual и openItems отмечены как missing. На момент аудита точность, границы и пиктограммы этих кандидатов не проверены; прежде чем запрашивать скриншоты, супервизору следует получить и визуально сверить файлы.
+
+- Кандидат Yoshimura Circuit: https://cdn.sanity.io/images/jr6fd40q/production/04abe4b640251219aae8924cd1fcf0b63dcf9df5-883x1416.png
+- Кандидат Modern Sights: https://cdn.sanity.io/images/jr6fd40q/production/f6445584655abfcade74da39fbe4dc99d7ae555a-884x1416.png
+- Кандидат 70s Cruising: https://cdn.sanity.io/images/jr6fd40q/production/e2702e37f5d030aac2df0bab48e74386afb0364f-887x699.png
+- Кандидат Twist and Turn: https://cdn.sanity.io/images/jr6fd40q/production/83649261170cd9670e6d0cb89b983bea2f616643-885x700.png
+- Кандидат Hitting the Streets: https://cdn.sanity.io/images/jr6fd40q/production/4d57e556a20a5c5a1084ee8257b00f4c344b185a-888x702.png
+- Кандидат Yukimi Drift Attack: https://cdn.sanity.io/images/jr6fd40q/production/7054b0c7c8e1d345431347f94655262abfeff776-884x698.png
+- Кандидат Farmland Falls: https://cdn.sanity.io/images/jr6fd40q/production/923c770d803b5cac7a68b8a998ac194d3a1a38ae-885x700.png
+- Кандидат Hirosaki Tangle: https://cdn.sanity.io/images/jr6fd40q/production/c6f150397f3ae89cb2a69a7294328d9498d7ad8a-884x700.png
+- Кандидат Mini Games: https://cdn.sanity.io/images/jr6fd40q/production/d93ad7b2f098164323c96dc792ab50d1307665aa-885x696.png
+- Кандидат Legend Island Circuit: https://cdn.sanity.io/images/jr6fd40q/production/3f280a5763c961a1e1c5d00af96fbadfc3e81137-884x700.png
+- Кандидат Weekly Challenge with the 1986 MG Metro 6R4 for 150,000 CR: https://cdn.sanity.io/images/jr6fd40q/production/0753c2f9f4b039aa16d78c5139325a5983727779-883x1416.png
+- Кандидат #BridgingTheGap Photo Challenge for a Legendary Explorer Hat: https://cdn.sanity.io/images/jr6fd40q/production/ab2129fc44ceff43d7356a40a55fa21c6b36ce68-885x1417.png
+
+История Series 8 Spring скопирована штатным скриптом из supervisor-base-state.json побайтно: SHA-256 177d2a5cdcb86a2c899606aa79cb89b2094935ad73581825d5090949011b0314. Прошлый Monthly Rivals — Yukimi Circuit, новый — Legend Island Circuit, поэтому перенос старого изображения не выполнен.
