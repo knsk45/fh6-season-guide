@@ -17,7 +17,7 @@
     "expectedDailyItems": 7,
     "maxPublicHtmlBytes": 200000
   },
-  "lastContentUpdate": "2027-01-01T10:35:49+07:00",
+  "lastContentUpdate": "2027-01-01T13:00:38+07:00",
   "activities": [
     {
       "id": "activity_01_weekly",
@@ -30,22 +30,20 @@
       "tuneHtml": "1986 MG Metro 6R4: 157 739 975",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_01_weekly-tile.png",
+        "sourceImage": "activity_01_weekly-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/0753c2f9f4b039aa16d78c5139325a5983727779-883x1416.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_02_daily",
@@ -84,22 +82,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "image": "activity_03_photo-tile.png",
+        "sourceImage": "activity_03_photo-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "photo-challenge",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/ab2129fc44ceff43d7356a40a55fa21c6b36ce68-885x1417.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_04_eventlab",
@@ -112,22 +108,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
+        "image": "activity_04_eventlab-tile.png",
+        "sourceImage": "activity_04_eventlab-source.png",
+        "orientation": "vertical",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/04abe4b640251219aae8924cd1fcf0b63dcf9df5-883x1416.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_05_championship",
@@ -140,22 +134,20 @@
       "tuneHtml": "1973 BMW 2002 Turbo: 139 320 882",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_05_championship-tile.png",
+        "sourceImage": "activity_05_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/e2702e37f5d030aac2df0bab48e74386afb0364f-887x699.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_06_championship",
@@ -168,22 +160,20 @@
       "tuneHtml": "1994 Toyota Celica GT-Four ST205: 381 624 709",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_06_championship-tile.png",
+        "sourceImage": "activity_06_championship-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/83649261170cd9670e6d0cb89b983bea2f616643-885x700.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_07_championship",
@@ -196,22 +186,20 @@
       "tuneHtml": "2001 Acura Integra Type R: 133 576 980",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_07_championship-tile.png",
+        "sourceImage": "activity_07_championship-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "typeIconKey": "championship-street",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/4d57e556a20a5c5a1084ee8257b00f4c344b185a-888x702.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_08_drift_attack",
@@ -224,22 +212,20 @@
       "tuneHtml": "1970 Dodge Coronet Super Bee: 378 223 469",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_08_drift_attack-tile.png",
+        "sourceImage": "activity_08_drift_attack-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/7054b0c7c8e1d345431347f94655262abfeff776-884x698.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_09_speed_zone",
@@ -252,22 +238,20 @@
       "tuneHtml": "2015 Dodge Challenger SRT Hellcat: 135 109 156",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_09_speed_zone-tile.png",
+        "sourceImage": "activity_09_speed_zone-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/c6f150397f3ae89cb2a69a7294328d9498d7ad8a-884x700.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_10_danger_sign",
@@ -280,22 +264,20 @@
       "tuneHtml": "1970 Dodge Coronet Super Bee: 378 223 469",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_10_danger_sign-tile.png",
+        "sourceImage": "activity_10_danger_sign-source.png",
         "orientation": "horizontal",
         "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/923c770d803b5cac7a68b8a998ac194d3a1a38ae-885x700.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_11_trial",
@@ -308,22 +290,20 @@
       "tuneHtml": "2012 Nissan GT-R Black Edition (R35): 169 093 435",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
-        "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "image": "activity_11_trial-tile.png",
+        "sourceImage": "activity_11_trial-source.png",
+        "orientation": "vertical",
+        "typeIconKey": "trial",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/f6445584655abfcade74da39fbe4dc99d7ae555a-884x1416.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "community",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_12_horizon_play",
@@ -336,22 +316,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_12_horizon_play-tile.png",
+        "sourceImage": "activity_12_horizon_play-source.png",
         "orientation": "horizontal",
         "typeIconKey": "horizon-play",
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/d93ad7b2f098164323c96dc792ab50d1307665aa-885x696.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     },
     {
       "id": "activity_13_monthly_rivals",
@@ -364,22 +342,20 @@
       "tuneHtml": "Тюнинг не требуется.",
       "sourceHtml": "<a href=\"https://forza.net/fh6playlists\" target=\"_blank\" rel=\"noopener noreferrer\">Forza Playlist · Summer</a> · <a href=\"https://www.reddit.com/r/forza/comments/1yy6fad/fh6_summer_information_thread_series_9/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Information Thread</a> · <a href=\"https://www.reddit.com/r/ForzaHorizon6/comments/1yy35de/fh6_series_9_summer_festival_playlist_guide/\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit · Summer guide</a>",
       "visual": {
-        "image": "",
-        "sourceImage": "",
+        "image": "activity_13_monthly_rivals-tile.png",
+        "sourceImage": "activity_13_monthly_rivals-source.png",
         "orientation": "horizontal",
-        "typeIconKey": null,
-        "sourceUrl": "",
-        "sourceLabel": ""
+        "typeIconKey": "monthly-rivals",
+        "sourceUrl": "https://cdn.sanity.io/images/jr6fd40q/production/3f280a5763c961a1e1c5d00af96fbadfc3e81137-884x700.png",
+        "sourceLabel": "ForzaLabs — Legendary Explorers Summer, игровая плитка"
       },
       "completeness": {
         "condition": "confirmed",
         "solution": "community",
         "vehicleTune": "not_applicable",
-        "visual": "missing"
+        "visual": "community"
       },
-      "missingFields": [
-        "visual"
-      ]
+      "missingFields": []
     }
   ],
   "locales": {
@@ -481,90 +457,5 @@
       }
     }
   },
-  "openItems": [
-    {
-      "activityId": "activity_01_weekly",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_03_photo",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_04_eventlab",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_05_championship",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_06_championship",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_07_championship",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_08_drift_attack",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_09_speed_zone",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_10_danger_sign",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_11_trial",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_12_horizon_play",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    },
-    {
-      "activityId": "activity_13_monthly_rivals",
-      "field": "visual",
-      "reason": "Найдены кандидаты ForzaLabs, но CDN недоступен: байты и точность плитки не проверены.",
-      "nextCheck": "Получить и визуально сверить кандидат ForzaLabs из SOURCE_NOTES; при отсутствии точной плитки запросить оригинальный полный скриншот.",
-      "status": "missing"
-    }
-  ]
+  "openItems": []
 }
